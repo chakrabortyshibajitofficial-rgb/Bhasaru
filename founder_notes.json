@@ -1,0 +1,38 @@
+{
+  "section": "Notes from the Founder",
+  "sectionBn": "প্রতিষ্ঠাতার বার্তা",
+  "mandatoryOnSignup": true,
+  "showRandomOnLoad": true,
+  "skipEmptySlots": true,
+  "author": {
+    "en": "By Founder Shibajit Chakraborty",
+    "bn": "প্রতিষ্ঠাতা শিবাজীৎ চক্রবর্ত্তী"
+  },
+  "notes": [
+    {
+      "id": 1,
+      "en": "Never trust someone who doesn't respect their mother tongue.",
+      "bn": "যে নিজের মাতৃভাষাকে সম্মান করে না, তাকে কখনো বিশ্বাস করা উচিত নয়।"
+    },
+    {
+      "id": 2,
+      "en": "Think computers can replace everything? Spend one month interacting exclusively with machines, and you will realize the true value of human connection.",
+      "bn": "মনে করেন কম্পিউটারই সবকিছু? এক মাস শুধু যন্ত্রের সাথে কাটিয়ে দেখুন, তাহলেই বুঝবেন মানুষের সংস্পর্শের আসল মূল্য কতটা।"
+    },
+    {
+      "id": 3,
+      "en": "Anyone can produce a polished presentation or essay; the real proof that it is truly theirs is speaking about it unassisted, without a computer.",
+      "bn": "দারুণ প্রেজেন্টেশন বা লেখা তো যে কেউই তৈরি করতে পারে—সেটা যে সত্যিই নিজের, তার আসল প্রমাণ হলো কম্পিউটারের সাহায্য ছাড়া নিজেই তা বলতে পারা।"
+    },
+    {
+      "id": 4,
+      "en": "",
+      "bn": ""
+    },
+    {
+      "id": 5,
+      "en": "",
+      "bn": ""
+    }
+  ]
+}

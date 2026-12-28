@@ -1,0 +1,302 @@
+{
+  "chapter": 4,
+  "title": "That Dreadful 'Six' Once Again",
+  "titleBn": "আবার সেই মারাত্মক 'ছয়'",
+  "episodes": [
+    {
+      "id": "mp_c4_e1",
+      "chapter": 4,
+      "num": 7,
+      "title": "Six Lights in the Graveyard",
+      "titleBn": "গোরস্থানে ছয়টা আলো",
+      "xp": 35,
+      "paragraphs": [
+        {
+          "bn": "সুন্দরবাবু দুই কান চেপে মাটিতে উবু হয়ে বসে বললেন, 'আলো জ্বালো, আলো জ্বালো!' জয়ন্ত পরেশকে থামিয়ে বললে, 'না, আলো জ্বাললে শত্রুরা আমাদের দেখে ফেলবে। এখন অন্ধকারই আমাদের বন্ধু!'",
+          "en": "Sundarbabu crouched down, clamping both hands over his ears. “Light the lamps, light the lamps!” Jayanta stopped Paresh. “No—light them and the enemy will spot us. Right now, darkness is our best friend!”"
+        },
+        {
+          "bn": "ঝোপ থেকে চারটে চোখের আগুন জ্বলে উঠল—জয়ন্ত হেসে বললে, 'রজ্জুতে সর্পভ্রম করবেন না, দুটো শেয়াল!' হঠাৎ নদীর জলে ছপ্-ছপ্ শব্দ, কেউ গোরস্থানের দিকে দ্রুতপদে চলে গেল। পরেশ বললে, 'আমার ওপর দিয়ে সড়-সড় করে কী চলে গেল!' সুন্দরবাবু লাফাতে লাফাতে চিৎকার করলেন, 'হুস্-হুস্! কাটা ঘায়ে নুনের ছিটে দিও না মানিক!'",
+          "en": "Four glowing eyes flashed in a bush—Jayanta chuckled, “Don’t mistake a rope for a snake! Just two jackals.” Then came splashing in the river, and quick footsteps toward the graveyard. “Something slithered right over me!” Paresh yelped. Sundarbabu hopped wildly, shouting “Shoo! Don’t rub salt in the wound, Manik!”"
+        },
+        {
+          "bn": "দুপুর রাত্রে গভীর বনের ভিতর থেকে এক অস্বাভাবিক কণ্ঠ গর্জে উঠল—'ওরে আয়, ওরে আয়! কবরে কবরে দুয়ার খুলে যাক, মরা চোখে চোখে আলো ফুটুক! বেগম-সাহেবা বসে বসে কাঁদছে, বাঁদীরা অন্ধকারে দেখতে পাচ্ছে না!'",
+          "en": "At midnight, an unnatural voice boomed from the abandoned graveyard: “Come, oh come! Let every grave fly open, let light spark in dead eyes! The Begum Sahiba is weeping, and her handmaidens can’t see in the dark!”"
+        },
+        {
+          "bn": "মানিক চুপিচুপি জয়ন্তর কাঁধ চেপে ধরল—দুইশত গজ তফাতে গোরস্থানের ভিতরে নড়ে বেড়াচ্ছে কতকগুলো আলো। জয়ন্ত বললে, 'মানিক, নদীর তীরে আমরা আজ ছয় জোড়া পদচিহ্ন আবিষ্কার করেছিলাম তো? এখন ঐ আলোগুলো গুনে দেখ দেখি।' মানিক গুনে বললে, 'এক, দুই, তিন, চার, পাঁচ, ছয়! ছ-জন লোক!'",
+          "en": "Manik gripped Jayanta’s shoulder. Two hundred yards away inside the graveyard, lights drifted in a line. “Manik, we discovered six pairs of footprints along the riverbank today, didn’t we? Count those lights.” Manik whispered, “One, two, three, four, five, six—six men!”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "slithered",
+          "bn": "সাপের মতো সড়সড় করে চলে যাওয়া",
+          "pron": "স্লি-দার্ড",
+          "pos": "verb"
+        },
+        {
+          "word": "drifted",
+          "bn": "ধীরে ধীরে ভেসে / নড়ে বেড়ানো",
+          "pron": "ড্রিফ-টেড",
+          "pos": "verb"
+        },
+        {
+          "word": "handmaiden",
+          "bn": "বাঁদী / দাসী",
+          "pron": "হ্যান্ড-মেইডেন",
+          "pos": "noun"
+        },
+        {
+          "word": "rub salt in the wound",
+          "bn": "কাটা ঘায়ে নুনের ছিটে দেওয়া",
+          "pron": "রাব সল্ট ইন দ্য উন্ড",
+          "pos": "idiom"
+        }
+      ],
+      "tips": [
+        {
+          "type": "Gap Restored",
+          "text": "Confirmed from the original Bengali scan: 'নদীর জলে ছপ্-ছপ্' (fixed 'জন্মে') and 'ছয় জোড়া পদচিহ্ন আবিষ্কার করেছিলাম তো?' (recovered hidden text)."
+        },
+        {
+          "type": "Cultural Gloss",
+          "text": "'দুপুর রাত্রি' means midnight (not noon!). And 'রজ্জুতে সর্পভ্রম' = 'mistaking a rope for a snake' (imagining danger where none exists)."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "meaning",
+          "prompt": "What does 'Don't rub salt in the wound!' mean?",
+          "options": [
+            "Don't make a bad feeling worse",
+            "Pass me the salt",
+            "Run away fast",
+            "Bandage the leg"
+          ],
+          "answer": "Don't make a bad feeling worse",
+          "explain": "কাটা ঘায়ে নুনের ছিটে দেওয়া।"
+        },
+        {
+          "type": "fill",
+          "prompt": "Don't ___ a rope for a snake — it's just two jackals!",
+          "options": [
+            "mistake",
+            "turn",
+            "make",
+            "throw"
+          ],
+          "answer": "mistake",
+          "explain": "Collocation: 'mistake A for B' (রজ্জুতে সর্পভ্রম করা)।"
+        },
+        {
+          "type": "arrange",
+          "prompt": "Build: 'এখন অন্ধকারই আমাদের বন্ধু!'",
+          "words": [
+            "friend!",
+            "best",
+            "our",
+            "is",
+            "darkness",
+            "Right",
+            "now,"
+          ],
+          "answer": [
+            "Right",
+            "now,",
+            "darkness",
+            "is",
+            "our",
+            "best",
+            "friend!"
+          ],
+          "explain": "Crisp spoken phrasing."
+        },
+        {
+          "type": "banglish",
+          "prompt": "What does 'দুপুর রাত্রি' mean in natural English?",
+          "options": [
+            "Midnight",
+            "Noon night",
+            "Afternoon evening"
+          ],
+          "answer": "Midnight",
+          "explain": "Classic Bengali idiom — never translate literally as 'noon night'!"
+        },
+        {
+          "type": "match",
+          "prompt": "Match Ch. 4 Ep. 1 vocab",
+          "pairs": [
+            [
+              "slithered",
+              "সড়সড় করে গেল"
+            ],
+            [
+              "drifted",
+              "ভেসে বেড়াল"
+            ],
+            [
+              "handmaiden",
+              "বাঁদী"
+            ],
+            [
+              "Midnight",
+              "দুপুর রাত্রি"
+            ]
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Whisper with suspense:",
+          "text": "Count those lights. One, two, three, four, five, six — six men!"
+        }
+      ]
+    },
+    {
+      "id": "mp_c4_e2",
+      "chapter": 4,
+      "num": 8,
+      "title": "Run for Your Lives!",
+      "titleBn": "দুই গাড়ি চূর্ণ ও পলায়ন",
+      "xp": 35,
+      "paragraphs": [
+        {
+          "bn": "অমিয় উত্তেজিত হয়ে বললে, 'ওরাই শীলাকে চুরি করেছে! আমি এখনই আক্রমণ করব!' জয়ন্ত তাকে থামিয়ে বললে, 'শান্ত হোন অমিয়বাবু, এখন গোয়ার্তুমি করবার সময় নয়! কাল সকালে এই গোরস্থানই হবে আমাদের কার্যক্ষেত্র।'",
+          "en": "Amiya trembled with rage. “They took Sheela! I’m attacking right now!” Jayanta gripped his arm. “Calm down, Amiyababu—this isn’t the time for recklessness. Tomorrow morning, that graveyard is our battlefield.”"
+        },
+        {
+          "bn": "মোটরের দিকে ফিরতেই বনের পথে শোনা গেল দুইখানা গাড়ির গর্জন, আর তারপরেই দুটি ভয়ানক দুর্ঘটনার শব্দ! যেখানে গাড়ি ছিল, সেখানে দু-খানা মোটরের কোনোটিই আর নেই।",
+          "en": "As they headed back, two engines roared through the forest—followed by two sickening crashes! When they reached their parking spot, both cars were gone."
+        },
+        {
+          "bn": "জয়ন্ত তিক্ত স্বরে বললে, 'অদৃশ্য শত্রু দু-খানা মোটরই চালিয়ে ছেড়ে দিয়েছে! আমাদের পালাবার পথ বন্ধ।' সুন্দরবাবু বললেন, 'তোমরা আসো আর না-ই আসো, এই আমি দৌড় মারলুম!'",
+          "en": "Jayanta spoke bitterly: “Our unseen enemy let both cars roll loose and smash into the trees! Our escape route is cut off.” Sundarbabu bolted. “Come or don’t come—I’m making a run for it right now!”"
+        },
+        {
+          "bn": "হঠাৎ পিছনে ধূপ-ধুপ করে পায়ের শব্দ—যেন একদল সৈন্য তালে তালে এগিয়ে আসছে! জয়ন্ত বললে, 'যা ভেবেছি তাই! ঐ ওরা আক্রমণ করতে আসছে! এখন পালানো ছাড়া উপায় নেই!'",
+          "en": "Suddenly, heavy footsteps thundered behind them—thud, thud, thud—like soldiers marching straight in step! “Just as I thought!” Jayanta shouted. “They’re coming for us—RUN!”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "recklessness",
+          "bn": "গোয়ার্তুমি / হঠকারিতা",
+          "pron": "রেক-লেস-নেস",
+          "pos": "noun"
+        },
+        {
+          "word": "sickening",
+          "bn": "ভয়ানক / আঁতকে ওঠার মতো",
+          "pron": "সিক-নিং",
+          "pos": "adj"
+        },
+        {
+          "word": "bolted",
+          "bn": "এক দৌড়ে পালাল",
+          "pron": "বোল-টেড",
+          "pos": "verb"
+        },
+        {
+          "word": "cut off",
+          "bn": "বন্ধ / বিচ্ছিন্ন হয়ে যাওয়া",
+          "pron": "কাট অফ",
+          "pos": "phrasal verb"
+        }
+      ],
+      "tips": [
+        {
+          "type": "Continuity Note",
+          "text": "Chapters 1–3 only mention Amiya's car, so 'both cars' hints that Jayanta's party arrived in a second car of their own."
+        },
+        {
+          "type": "Spoken English",
+          "text": "Instead of stiff 'I am firmly resolved to run away', natural spoken English is 'My mind's made up — I'm making a run for it!'"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "meaning",
+          "prompt": "What does 'cut off' mean in 'our escape route is cut off'?",
+          "options": [
+            "Blocked / closed completely",
+            "Shortened with scissors",
+            "Lit up",
+            "Opened wider"
+          ],
+          "answer": "Blocked / closed completely",
+          "explain": "Cut off = যাওয়া বা পালানোর পথ বন্ধ হয়ে যাওয়া।"
+        },
+        {
+          "type": "fill",
+          "prompt": "Come or don't come — I'm making a ___ for it right now!",
+          "options": [
+            "run",
+            "walk",
+            "go",
+            "step"
+          ],
+          "answer": "run",
+          "explain": "Idiom: 'make a run for it' = চম্পট দেওয়া / দৌড়ে পালানো।"
+        },
+        {
+          "type": "arrange",
+          "prompt": "Build: 'এখন গোয়ার্তুমি করার সময় নয়!'",
+          "words": [
+            "recklessness.",
+            "for",
+            "time",
+            "the",
+            "isn't",
+            "This"
+          ],
+          "answer": [
+            "This",
+            "isn't",
+            "the",
+            "time",
+            "for",
+            "recklessness."
+          ],
+          "explain": "Natural spoken warning."
+        },
+        {
+          "type": "banglish",
+          "prompt": "Fix Bengali-to-English: 'Come or not come, I am running.'",
+          "options": [
+            "Come or don't come — I'm making a run for it!",
+            "Whether you come not come, I run."
+          ],
+          "answer": "Come or don't come — I'm making a run for it!",
+          "explain": "Smooth, punchy spoken phrasing."
+        },
+        {
+          "type": "match",
+          "prompt": "Match Ch. 4 Ep. 2 vocab",
+          "pairs": [
+            [
+              "recklessness",
+              "গোয়ার্তুমি"
+            ],
+            [
+              "bolted",
+              "দৌড় মারল"
+            ],
+            [
+              "cut off",
+              "পথ বন্ধ"
+            ],
+            [
+              "sickening",
+              "আঁতকে ওঠার মতো"
+            ]
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Shout urgently:",
+          "text": "Just as I thought! They're coming for us — run!"
+        }
+      ]
+    }
+  ]
+}

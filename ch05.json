@@ -1,0 +1,297 @@
+{
+  "chapter": 5,
+  "title": "Nawab",
+  "titleBn": "নবাব",
+  "episodes": [
+    {
+      "id": "mp_c5_e1",
+      "chapter": 5,
+      "num": 9,
+      "title": "The Arrest of Haji Nawab Ali",
+      "titleBn": "হাজী নবাব আলির গ্রেপ্তার",
+      "xp": 35,
+      "paragraphs": [
+        {
+          "bn": "সারারাত পাহাড়ি-পথে ছুটে পরদিন দুপুরে তারা এক পুলিশ ফাঁড়িতে পৌঁছল। দারোগা পীর মহম্মদ সাহেব সকলকে আদর-যত্ন করলেন। জয়ন্ত অবাক হয়ে ভাবল—ভোরবেলা ঊষা সিঁথায় সিঁদুরের রেখা টানতেই পিছনকার সেই একগুঁয়ে পায়ের শব্দগুলো থেমে গিয়েছিল কেন?",
+          "en": "After scrambling across rocky hills all night, they stumbled into a police outpost at midday. Sub-Inspector Pir Mohammad Sahib took everyone in warmly. Still shaken, Jayanta wondered: the instant dawn streaked vermilion across the eastern sky, why had those relentless footsteps stopped dead?"
+        },
+        {
+          "bn": "সন্ধ্যায় চায়ে চুমুক দিতে গিয়েই সুন্দরবাবু চেঁচিয়ে উঠলেন—'মনে নেই, কাল পাহাড় থেকে ডিগবাজি খেয়ে পড়েছিলুম? মরতে আমায় ভূতে কিলোলো, তাই তোমার সঙ্গে এসেছি!'",
+          "en": "Sipping his evening tea, Sundarbabu yelped in pain. “Have you forgotten I tumbled head over heels down a hill last night? What on earth possessed me to tag along with you?”"
+        },
+        {
+          "bn": "ঠিক তখনই জানলা দিয়ে রাস্তার দিকে তাকিয়ে অমিয় চায়ের কাপ রেখে ঝড়ের বেগে ছুটে বেরিয়ে চিৎকার করল—'তাকে ধরেছি!' বাইরে সবাই ঘিরে ধরল দীর্ঘ, ঘোর কালো এক লোককে—পরনে কালো ওভারকোট ও কালো পাজামা, গোখরো সাপের মতো পলকহীন চোখ!",
+          "en": "Just then, Amiya spotted someone outside the window, slammed his cup down, and bolted out yelling, “I’ve got him!” Everyone surrounded a tall, pitch-dark man in a black overcoat and black pajamas—with unblinking cobra eyes."
+        },
+        {
+          "bn": "দারোগা জিজ্ঞেস করলেন, 'তোমার নাম কী?' —'হাজী নবাব আলি। আমি হাজী! মিথ্যে বলা আমার পাপ।' মহম্মদ সাহেব বললেন, 'তুমি হাজীই হও আর কাজীই হও আর পাজীই হও, আজ তোমাকে ফাঁড়িতে বন্ধ থাকতেই হবে! এই সেপাই, একে নিয়ে যাও!'",
+          "en": "The Sub-Inspector questioned him: “Your name?” “Haji Nawab Ali. Lying is a sin for me.” Mohammad Sahib snorted, “Haji, judge, or scoundrel—you’re spending tonight locked up! Constable, take him away!”"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "relentless",
+          "bn": "একগুঁয়ে / নাছোড়বান্দা",
+          "pron": "রি-লেন্ট-লেস",
+          "pos": "adj"
+        },
+        {
+          "word": "possessed me",
+          "bn": "আমাকে ভূতে পেল / কী মনে করে",
+          "pron": "পজেসড্ মি",
+          "pos": "idiom"
+        },
+        {
+          "word": "scoundrel",
+          "bn": "পাজী / বদমাশ",
+          "pron": "স্কাউন-ড্রেল",
+          "pos": "noun"
+        },
+        {
+          "word": "snorted",
+          "bn": "নাক দিয়ে শব্দ করে বিদ্রূপ/বিরক্তি প্রকাশ",
+          "pron": "স্নর্টেড",
+          "pos": "verb"
+        }
+      ],
+      "tips": [
+        {
+          "type": "Cultural Gloss",
+          "text": "'ভূতে কিলোলো' = 'What on earth possessed me to...?' (humorous Bengali idiom). Also standardized 'Sub-Inspector' for Daroga Pir Mohammad Sahib (not Inspector, avoiding confusion with Sundarbabu!)."
+        },
+        {
+          "type": "Banglish Fix",
+          "text": "Say 'Lying is a sin for me' instead of stiff 'To tell a lie is a sin for me'."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "meaning",
+          "prompt": "What does 'What on earth possessed me to tag along?' mean?",
+          "options": [
+            "Why was I crazy enough to come with you?",
+            "A ghost pushed my arm",
+            "I lost my hat",
+            "I brought tea"
+          ],
+          "answer": "Why was I crazy enough to come with you?",
+          "explain": "Perfect spoken match for 'মরতে আমায় ভূতে কিলোলো!'"
+        },
+        {
+          "type": "fill",
+          "prompt": "Haji, judge, or ___ — you're spending tonight locked up!",
+          "options": [
+            "scoundrel",
+            "saint",
+            "student",
+            "driver"
+          ],
+          "answer": "scoundrel",
+          "explain": "Matches the rhyming Bengali trio হাজী, কাজী, পাজী!"
+        },
+        {
+          "type": "arrange",
+          "prompt": "Build: 'মিথ্যে বলা আমার পাপ।'",
+          "words": [
+            "me.",
+            "for",
+            "sin",
+            "a",
+            "is",
+            "Lying"
+          ],
+          "answer": [
+            "Lying",
+            "is",
+            "a",
+            "sin",
+            "for",
+            "me."
+          ],
+          "explain": "Gerund subject ('Lying is...') sounds super natural!"
+        },
+        {
+          "type": "banglish",
+          "prompt": "Choose the accurate police rank for 'দারোগা':",
+          "options": [
+            "Sub-Inspector Pir Mohammad Sahib",
+            "Constable Pir Mohammad Sahib"
+          ],
+          "answer": "Sub-Inspector Pir Mohammad Sahib",
+          "explain": "Daroga = Sub-Inspector (keeping Sundarbabu distinct as Inspector)."
+        },
+        {
+          "type": "match",
+          "prompt": "Match Ch. 5 Ep. 1 vocab",
+          "pairs": [
+            [
+              "relentless",
+              "একগুঁয়ে"
+            ],
+            [
+              "scoundrel",
+              "পাজী"
+            ],
+            [
+              "possessed me",
+              "ভূতে কিলোলো"
+            ],
+            [
+              "snorted",
+              "বিদ্রূপে নাক সিঁটকাল"
+            ]
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Deliver Daroga's punchline:",
+          "text": "Haji, judge, or scoundrel — you're spending tonight locked up!"
+        }
+      ]
+    },
+    {
+      "id": "mp_c5_e2",
+      "chapter": 5,
+      "num": 10,
+      "title": "The Empty Cell & Dead Watchman",
+      "titleBn": "খালি কয়েদখানা ও মৃত চৌকিদার",
+      "xp": 40,
+      "paragraphs": [
+        {
+          "bn": "গভীর রাত্রে ঘুমন্ত সুন্দরবাবু চিৎকার করে উঠলেন—'আমার কানের কাছে একটা বিদঘুটে হাসি শুনলুম! তারা এসেছে!' মানিক জানলা খুলতেই অন্ধকারে শোনা গেল সমতালে পা ফেলে কারা চলে যাচ্ছে।",
+          "en": "Deep in the night, Sundarbabu bolted upright screaming: “I heard a hideous laugh right beside my ear! They’re here!” Manik flung open a window—and outside, steady footsteps marched away through the dark."
+        },
+        {
+          "bn": "নবাবের ঘরের দরজা খোলা—ভিতরে কেউ নেই! সুন্দরবাবু বললেন, 'ফুঁসমন্ত্র! ফুঁসমন্ত্রে নবাব উড়ে গেছে!' জয়ন্ত গম্ভীর হয়ে দেখিয়ে বললে, 'ফুঁসমন্ত্রের নিকুচি করেছে! তালায় চাবি লাগানো রয়েছে। রক্ত-মাংসের হাতই এই কুলুপ খুলেছে!'",
+          "en": "Nawab’s cell stood wide open—empty! “Sorcery!” Sundarbabu gasped. “He vanished by magic!” Jayanta snapped, “Forget that magic nonsense! Look—the key is still sitting in the padlock. Flesh-and-blood hands unlocked this door!”"
+        },
+        {
+          "bn": "মানিক বললে, 'দরজার সামনে যে চৌকিদার ছিল, সে কোথায়?' উঠানে দেয়ালে ঠেসান দিয়ে বসেছিল সেই চৌকিদার—গায়ে কোথাও আঘাতের চিহ্ন নেই, কিন্তু একেবারে মরে কাঠ হয়ে গেছে!",
+          "en": "“Where’s the watchman who was guarding the door?” Manik asked. Slumped against the courtyard wall sat that very watchman—stone dead and stiff as a board, yet without a single mark on his body."
+        },
+        {
+          "bn": "লণ্ঠন তুলে তার মুখ দেখেই জয়ন্ত স্তম্ভিত—ভুরু কপালে উঠে গেছে, চোখ দুটো ঠিকরে পড়তে চাইছে, মুখ হাঁ করে আছে। সে যেন চোখের সামনে নরক-দৃশ্য দেখেই আত্মহারা হয়ে মারা পড়েছে!",
+          "en": "Jayanta raised the lantern and froze. The man’s brows shot up his forehead, his eyes bulged wide, and his mouth gaped open. It looked as though he’d seen hell itself—and died purely of sheer terror!"
+        }
+      ],
+      "vocab": [
+        {
+          "word": "hideous",
+          "bn": "বিদঘুটে / ভয়ঙ্কর",
+          "pron": "হি-ডি-য়াস",
+          "pos": "adj"
+        },
+        {
+          "word": "padlock",
+          "bn": "তালা / কুলুপ",
+          "pron": "প্যাড-লক",
+          "pos": "noun"
+        },
+        {
+          "word": "slumped",
+          "bn": "এলিয়ে পড়া / ঠেসান দিয়ে থাকা",
+          "pron": "স্লাম্পড্",
+          "pos": "verb"
+        },
+        {
+          "word": "sheer terror",
+          "bn": "ভীষণ আতঙ্ক",
+          "pron": "শিয়ার টেরর",
+          "pos": "phrase"
+        }
+      ],
+      "tips": [
+        {
+          "type": "Series Progress",
+          "text": "Chapters 1–5 complete! Chapters 6+ of Manush Pishach can be dropped into data/story/ later without reinstalling the APK."
+        },
+        {
+          "type": "OCR Fixes Applied",
+          "text": "Standardized 'ফুসস্মন্ত্র' → 'ফুঁসমন্ত্র' and 'অপরাধিদের' → 'অপরাধীদের', and rendered 'ফুঁসমন্ত্রের নিকুচি করেছে!' as natural spoken 'Forget that magic nonsense!'"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "meaning",
+          "prompt": "What does 'stone dead and stiff as a board' mean?",
+          "options": [
+            "Completely dead and rigid",
+            "Sleeping peacefully",
+            "Hiding silently",
+            "Running fast"
+          ],
+          "answer": "Completely dead and rigid",
+          "explain": "Natural idiom for 'একেবারে মরে কাঠ হয়ে আছে।'"
+        },
+        {
+          "type": "fill",
+          "prompt": "Look — the key is still sitting in the ___!",
+          "options": [
+            "padlock",
+            "window",
+            "pocket",
+            "lantern"
+          ],
+          "answer": "padlock",
+          "explain": "Padlock = তালা / কুলুপ।"
+        },
+        {
+          "type": "arrange",
+          "prompt": "Build: 'রক্ত-মাংসের হাতই এই কুলুপ খুলেছে!'",
+          "words": [
+            "door!",
+            "this",
+            "unlocked",
+            "hands",
+            "Flesh-and-blood"
+          ],
+          "answer": [
+            "Flesh-and-blood",
+            "hands",
+            "unlocked",
+            "this",
+            "door!"
+          ],
+          "explain": "Crisp detective logic in English."
+        },
+        {
+          "type": "banglish",
+          "prompt": "Pick natural English for 'ফুঁসমন্ত্রের নিকুচি করেছে!':",
+          "options": [
+            "Discard your talk of sorcery!",
+            "Forget that magic nonsense!"
+          ],
+          "answer": "Forget that magic nonsense!",
+          "explain": "Punchy, authentic spoken reaction."
+        },
+        {
+          "type": "match",
+          "prompt": "Match Ch. 5 Ep. 2 vocab",
+          "pairs": [
+            [
+              "hideous",
+              "বিদঘুটে"
+            ],
+            [
+              "padlock",
+              "কুলুপ / তালা"
+            ],
+            [
+              "slumped",
+              "এলিয়ে পড়েছিল"
+            ],
+            [
+              "sheer terror",
+              "ভীষণ আতঙ্ক"
+            ]
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Read aloud like Jayanta:",
+          "text": "Forget that magic nonsense! Flesh-and-blood hands unlocked this door!"
+        }
+      ]
+    }
+  ]
+}

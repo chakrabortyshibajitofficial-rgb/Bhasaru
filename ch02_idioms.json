@@ -1,0 +1,2192 @@
+{
+  "id": "ch02_idioms",
+  "subject": "English Only",
+  "chapter": 2,
+  "title": "Idioms & Phrases",
+  "titleBn": "বাগধারা ও বাক্যাংশ",
+  "sourceNote": "Verified & corrected from Mission Panchayat 2026, Chapter 15 (pp. 457–470; book skipped #28, merged dups #146 & #118)",
+  "totalUnique": 207,
+  "categories": [
+    "Ease & Difficulty",
+    "Conflict & Danger",
+    "Secrets, Lies & Betrayal",
+    "Money & Effort",
+    "Time & Speed",
+    "Mind & Behavior",
+    "Everyday Speech",
+    "High-Yield MCQ Extras"
+  ],
+  "items": [
+    {
+      "num": 1,
+      "idiom": "A bed of roses",
+      "meaningEn": "An easy and happy situation",
+      "meaningBn": "আরামদায়ক অবস্থা",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 2,
+      "idiom": "A bird's-eye view",
+      "meaningEn": "A general view from above",
+      "meaningBn": "একপলকে ভাসা ভাসা দেখা",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 3,
+      "idiom": "A blessing in disguise",
+      "meaningEn": "A misfortune that eventually results in something good",
+      "meaningBn": "বিপদের মুখে আশীর্বাদ",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 4,
+      "idiom": "A bone of contention",
+      "meaningEn": "Cause of dispute",
+      "meaningBn": "বিবাদের কারণ",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 5,
+      "idiom": "A burning question",
+      "meaningEn": "An important or urgent issue",
+      "meaningBn": "অতি গুরুত্বপূর্ণ বিষয়",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 6,
+      "idiom": "A cakewalk",
+      "meaningEn": "Something very easy",
+      "meaningBn": "অত্যন্ত সহজ কাজ",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 7,
+      "idiom": "A close shave",
+      "meaningEn": "A narrow escape from danger",
+      "meaningBn": "অল্পের জন্য বেঁচে যাওয়া",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 8,
+      "idiom": "A dark horse",
+      "meaningEn": "An unexpected winner",
+      "meaningBn": "অপ্রত্যাশিত বিজয়ী",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 9,
+      "idiom": "A fish out of water",
+      "meaningEn": "An uncomfortable situation",
+      "meaningBn": "অস্বস্তিকর অবস্থা",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 10,
+      "idiom": "A hard nut to crack",
+      "meaningEn": "A difficult problem to solve",
+      "meaningBn": "কঠিন সমস্যা",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 11,
+      "idiom": "A hot potato",
+      "meaningEn": "A controversial issue everyone avoids handling",
+      "meaningBn": "বিতর্কিত ও স্পর্শকাতর বিষয়",
+      "category": "Conflict & Danger",
+      "note": "Often a delicate issue people try to pass on to others."
+    },
+    {
+      "num": 12,
+      "idiom": "A piece of cake",
+      "meaningEn": "Very easy",
+      "meaningBn": "খুব সহজ",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 13,
+      "idiom": "A rainy day",
+      "meaningEn": "Time of financial need",
+      "meaningBn": "দুর্দিন বা অভাবের সময়",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 14,
+      "idiom": "A red-letter day",
+      "meaningEn": "A very important or memorable day",
+      "meaningBn": "স্মরণীয় দিন",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 15,
+      "idiom": "A wild goose chase",
+      "meaningEn": "A useless search",
+      "meaningBn": "পণ্ডশ্রম বা বৃথা চেষ্টা",
+      "category": "Money & Effort",
+      "note": "Also appeared as duplicate #146 in the book; merged here."
+    },
+    {
+      "num": 16,
+      "idiom": "Achilles' heel",
+      "meaningEn": "A weak point",
+      "meaningBn": "দুর্বল জায়গা",
+      "category": "Conflict & Danger",
+      "note": "From Greek mythology: Achilles' only vulnerable spot."
+    },
+    {
+      "num": 17,
+      "idiom": "Add fuel to the fire",
+      "meaningEn": "To make a bad situation worse",
+      "meaningBn": "আগুনে ঘি ঢালা",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 18,
+      "idiom": "Against the clock",
+      "meaningEn": "In a great hurry",
+      "meaningBn": "সময়ের সাথে পাল্লা দিয়ে",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 19,
+      "idiom": "All ears",
+      "meaningEn": "Listening carefully",
+      "meaningBn": "খুব মন দিয়ে শোনা",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 20,
+      "idiom": "An apple of discord",
+      "meaningEn": "Cause of quarrel",
+      "meaningBn": "বিবাদের বিষয়",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 21,
+      "idiom": "Apple of one's eye",
+      "meaningEn": "Very dear or favorite",
+      "meaningBn": "চোখের মণি / অতি আদরের",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 22,
+      "idiom": "At a snail's pace",
+      "meaningEn": "Very slowly",
+      "meaningBn": "অত্যন্ত ধীর গতিতে",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 23,
+      "idiom": "At arm's length",
+      "meaningEn": "To avoid being friendly / keep distance",
+      "meaningBn": "দূরত্ব বজায় রাখা",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 24,
+      "idiom": "At daggers drawn",
+      "meaningEn": "To have bitter enmity",
+      "meaningBn": "ঘোর শত্রুতা",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 25,
+      "idiom": "At loggerheads",
+      "meaningEn": "In strong disagreement",
+      "meaningBn": "প্রবল মতবিরোধ",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 26,
+      "idiom": "At the eleventh hour",
+      "meaningEn": "At the last moment",
+      "meaningBn": "শেষ মুহূর্তে",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 27,
+      "idiom": "Back to square one",
+      "meaningEn": "Back to the beginning",
+      "meaningBn": "পুনরায় গোড়া থেকে শুরু",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 29,
+      "idiom": "Beat around the bush",
+      "meaningEn": "Avoid the main topic",
+      "meaningBn": "কাজের কথা না বলে ঘুরিয়ে ফিরিয়ে বলা",
+      "category": "Everyday Speech",
+      "note": "UK variant: 'beat about the bush' (used in MCQ Q4).",
+      "alt": "To beat about the bush"
+    },
+    {
+      "num": 30,
+      "idiom": "Beside oneself",
+      "meaningEn": "To be extremely agitated (or overwhelmed with emotion)",
+      "meaningBn": "অত্যন্ত বিচলিত বা ক্ষিপ্ত হওয়া",
+      "category": "Mind & Behavior",
+      "note": "Used with 'with': beside oneself with rage, grief, or joy."
+    },
+    {
+      "num": 31,
+      "idiom": "Between the devil and the deep sea",
+      "meaningEn": "Between two equal dangers",
+      "meaningBn": "শ্যাম রাখি না কূল রাখি অবস্থা",
+      "category": "Conflict & Danger",
+      "fixed": true,
+      "note": "Corrected Bengali 'কুল' → কূল. Synonym pair: Between Scylla and Charybdis (#171)."
+    },
+    {
+      "num": 32,
+      "idiom": "Bite the dust",
+      "meaningEn": "To fail or be defeated",
+      "meaningBn": "পরাজিত হওয়া",
+      "category": "Conflict & Danger",
+      "note": "Informally also means to break down or die."
+    },
+    {
+      "num": 33,
+      "idiom": "Black sheep",
+      "meaningEn": "A person who brings shame to a family",
+      "meaningBn": "কুলাঙ্গার",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 34,
+      "idiom": "Blow one's own trumpet",
+      "meaningEn": "To praise oneself",
+      "meaningBn": "নিজের ঢাক নিজে পেটানো",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 35,
+      "idiom": "Blue blood",
+      "meaningEn": "Of noble birth",
+      "meaningBn": "অভিজাত বংশীয়",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 36,
+      "idiom": "Break the ice",
+      "meaningEn": "To start a conversation in an awkward situation",
+      "meaningBn": "জড়তা কাটিয়ে কথাবার্তা শুরু করা",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 37,
+      "idiom": "Bring to light",
+      "meaningEn": "To reveal",
+      "meaningBn": "প্রকাশ করা",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 38,
+      "idiom": "Burn the midnight oil",
+      "meaningEn": "Work or study late into the night",
+      "meaningBn": "রাত জেগে কঠোর পরিশ্রম করা",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 39,
+      "idiom": "Bury the hatchet",
+      "meaningEn": "To make peace",
+      "meaningBn": "বিবাদ মিটিয়ে ফেলা",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 40,
+      "idiom": "By fits and starts",
+      "meaningEn": "Irregularly",
+      "meaningBn": "অনিয়মিতভাবে",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 41,
+      "idiom": "By hook or by crook",
+      "meaningEn": "By any means, fair or foul",
+      "meaningBn": "যেকোনো উপায়ে",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 42,
+      "idiom": "By leaps and bounds",
+      "meaningEn": "Very rapidly",
+      "meaningBn": "অতি দ্রুত গতিতে",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 43,
+      "idiom": "Call a spade a spade",
+      "meaningEn": "To speak plainly and directly",
+      "meaningBn": "স্পষ্টাস্পষ্টি কথা বলা",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 44,
+      "idiom": "Call it a day",
+      "meaningEn": "To stop working for the day",
+      "meaningBn": "আজকের মতো কাজ শেষ করা",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 45,
+      "idiom": "Castles in the air",
+      "meaningEn": "Daydreaming / unrealistic plans",
+      "meaningBn": "আকাশকুসুম কল্পনা",
+      "category": "Mind & Behavior",
+      "note": "Merged duplicate #118 ('To build castles in the air').",
+      "alt": "To build castles in the air"
+    },
+    {
+      "num": 46,
+      "idiom": "Cat and dog life",
+      "meaningEn": "A life full of quarrels",
+      "meaningBn": "ঝগড়াটে জীবন",
+      "category": "Conflict & Danger",
+      "note": "Often used as 'lead a cat-and-dog life'."
+    },
+    {
+      "num": 47,
+      "idiom": "Chicken-hearted",
+      "meaningEn": "Lacking courage / cowardly",
+      "meaningBn": "ভীতু",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 48,
+      "idiom": "Cock and bull story",
+      "meaningEn": "An unbelievable, made-up story",
+      "meaningBn": "আষাঢ়ে গল্প",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 49,
+      "idiom": "Cold comfort",
+      "meaningEn": "Very slight or inadequate consolation",
+      "meaningBn": "যৎসামান্য সান্ত্বনা",
+      "category": "Mind & Behavior",
+      "note": "Often ironic — comfort that hardly helps at all."
+    },
+    {
+      "num": 50,
+      "idiom": "Crocodile tears",
+      "meaningEn": "False tears / insincere grief",
+      "meaningBn": "মায়ার কান্না",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 51,
+      "idiom": "Cry for the moon",
+      "meaningEn": "To ask for something impossible",
+      "meaningBn": "অসম্ভব কিছু চাওয়া",
+      "category": "Ease & Difficulty",
+      "note": "Kept p. 458's sharper Bengali meaning over Q9's looser gloss."
+    },
+    {
+      "num": 52,
+      "idiom": "Cut a sorry figure",
+      "meaningEn": "To give a poor impression",
+      "meaningBn": "খারাপ ফল করা বা লজ্জাজনক অবস্থায় পড়া",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 53,
+      "idiom": "Dead letter",
+      "meaningEn": "A law no longer in force",
+      "meaningBn": "অচল নিয়ম",
+      "category": "Everyday Speech",
+      "note": "Also refers to an undelivered/unclaimed postal letter."
+    },
+    {
+      "num": 54,
+      "idiom": "Die in harness",
+      "meaningEn": "Die while still in active service",
+      "meaningBn": "কর্মরত অবস্থায় মারা যাওয়া",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 55,
+      "idiom": "Dog in the manger",
+      "meaningEn": "A person who prevents others from enjoying what they cannot use",
+      "meaningBn": "নিজে ব্যবহার করবে না, অন্যকেও করতে দেবে না",
+      "category": "Mind & Behavior",
+      "fixed": true,
+      "note": "Updated Bengali 'দিবে না' → দেবে না."
+    },
+    {
+      "num": 56,
+      "idiom": "Eat humble pie",
+      "meaningEn": "To apologize under pressure / admit defeat",
+      "meaningBn": "ভুল স্বীকার করে ক্ষমা চাওয়া",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 57,
+      "idiom": "End in smoke",
+      "meaningEn": "To yield no result",
+      "meaningBn": "ব্যর্থ হওয়া",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 58,
+      "idiom": "Every dog has his day",
+      "meaningEn": "Everyone will have a period of success",
+      "meaningBn": "প্রত্যেকেরই সুসময় আসে",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 59,
+      "idiom": "Fair and square",
+      "meaningEn": "Honest and just",
+      "meaningBn": "সৎ / ন্যায়সঙ্গত",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 60,
+      "idiom": "Far and wide",
+      "meaningEn": "Everywhere",
+      "meaningBn": "সর্বত্র",
+      "category": "Everyday Speech",
+      "note": "Synonym pair: High and low (#181)."
+    },
+    {
+      "num": 61,
+      "idiom": "Feather in one's cap",
+      "meaningEn": "An achievement to be proud of",
+      "meaningBn": "গৌরবের বিষয়",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 62,
+      "idiom": "Fishy",
+      "meaningEn": "Suspicious",
+      "meaningBn": "সন্দেহজনক",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 63,
+      "idiom": "Flesh and blood",
+      "meaningEn": "Human nature / blood relative",
+      "meaningBn": "রক্তমাংসের শরীর / নিজের মানুষ",
+      "category": "Everyday Speech",
+      "note": "Also means family: 'my own flesh and blood'."
+    },
+    {
+      "num": 64,
+      "idiom": "French leave",
+      "meaningEn": "Absence without permission",
+      "meaningBn": "অনুমতি ছাড়া ছুটি নেওয়া",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 65,
+      "idiom": "From pillar to post",
+      "meaningEn": "From one place to another",
+      "meaningBn": "এক জায়গা থেকে অন্য জায়গায় ছোটাছুটি করা",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 66,
+      "idiom": "Get into hot water",
+      "meaningEn": "To get into trouble",
+      "meaningBn": "বিপদে পড়া",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 67,
+      "idiom": "Gift of the gab",
+      "meaningEn": "Talent for speaking fluently",
+      "meaningBn": "কথা বলার ক্ষমতা",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 68,
+      "idiom": "Gird up one's loins",
+      "meaningEn": "To prepare for hard work or action",
+      "meaningBn": "কোমর বেঁধে লাগা",
+      "category": "Money & Effort",
+      "fixed": true,
+      "note": "Fixed Bengali spelling 'কোমড়' → কোমর."
+    },
+    {
+      "num": 69,
+      "idiom": "Give a cold shoulder",
+      "meaningEn": "To ignore someone",
+      "meaningBn": "উপেক্ষা করা",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 70,
+      "idiom": "Go to the dogs",
+      "meaningEn": "To be ruined",
+      "meaningBn": "গোল্লায় যাওয়া",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 71,
+      "idiom": "Hand in glove",
+      "meaningEn": "In very close association",
+      "meaningBn": "ঘনিষ্ঠ সম্পর্ক",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 72,
+      "idiom": "Herculean task",
+      "meaningEn": "A task requiring great effort",
+      "meaningBn": "অত্যন্ত কঠিন কাজ",
+      "category": "Ease & Difficulty",
+      "note": "From the twelve labors of Hercules in Greek myth."
+    },
+    {
+      "num": 73,
+      "idiom": "Hit the nail on the head",
+      "meaningEn": "To say or do exactly the right thing",
+      "meaningBn": "একদম ঠিক কথা বলা",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 74,
+      "idiom": "In a nutshell",
+      "meaningEn": "Briefly",
+      "meaningBn": "সংক্ষেপে",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 75,
+      "idiom": "In black and white",
+      "meaningEn": "In writing",
+      "meaningBn": "লিখিতভাবে",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 76,
+      "idiom": "In cold blood",
+      "meaningEn": "Deliberately and without emotion",
+      "meaningBn": "ঠান্ডা মাথায় (অপরাধ)",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 77,
+      "idiom": "In the good books of",
+      "meaningEn": "To be in favor with someone",
+      "meaningBn": "কারো সুনজরে থাকা",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 78,
+      "idiom": "Ins and outs",
+      "meaningEn": "Full details",
+      "meaningBn": "খুঁটিনাটি সব তথ্য",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 79,
+      "idiom": "Iron will",
+      "meaningEn": "Strong determination",
+      "meaningBn": "দৃঢ় সংকল্প",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 80,
+      "idiom": "It takes two to tango",
+      "meaningEn": "Both people are responsible for an argument",
+      "meaningBn": "এক হাতে তালি বাজে না",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 81,
+      "idiom": "Keep one's fingers crossed",
+      "meaningEn": "To hope for the best",
+      "meaningBn": "মঙ্গল কামনা করা",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 82,
+      "idiom": "Keep the wolf from the door",
+      "meaningEn": "To avoid starvation or extreme poverty",
+      "meaningBn": "দারিদ্র্য বা অনাহার থেকে বাঁচা",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 83,
+      "idiom": "Kith and kin",
+      "meaningEn": "Blood relatives",
+      "meaningBn": "আত্মীয়স্বজন",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 84,
+      "idiom": "Laughing stock",
+      "meaningEn": "An object of ridicule",
+      "meaningBn": "হাসির পাত্র",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 85,
+      "idiom": "Leave no stone unturned",
+      "meaningEn": "To try every possible way",
+      "meaningBn": "কোনো চেষ্টার ত্রুটি না রাখা",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 86,
+      "idiom": "Lion's share",
+      "meaningEn": "The largest part",
+      "meaningBn": "সিংহভাগ / বড় অংশ",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 87,
+      "idiom": "Maiden speech",
+      "meaningEn": "First formal speech",
+      "meaningBn": "প্রথম ভাষণ",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 88,
+      "idiom": "Make both ends meet",
+      "meaningEn": "To live within one's income",
+      "meaningBn": "কোনোমতে আয়-ব্যয় সংস্থান করা",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 89,
+      "idiom": "Man of straw",
+      "meaningEn": "A weak, unreliable person of no substance",
+      "meaningBn": "দুর্বল ও অসার ব্যক্তি",
+      "category": "Mind & Behavior",
+      "note": "Not to be confused with the 'straw man' debate fallacy."
+    },
+    {
+      "num": 90,
+      "idiom": "Miss the boat",
+      "meaningEn": "To miss an opportunity",
+      "meaningBn": "সুযোগ হারানো",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 91,
+      "idiom": "Nip in the bud",
+      "meaningEn": "To stop something at the start",
+      "meaningBn": "অঙ্কুরেই বিনষ্ট করা",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 92,
+      "idiom": "Null and void",
+      "meaningEn": "Invalid / no longer legally binding",
+      "meaningBn": "বাতিল",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 93,
+      "idiom": "Off and on",
+      "meaningEn": "Occasionally",
+      "meaningBn": "মাঝে মাঝে",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 94,
+      "idiom": "On the horns of a dilemma",
+      "meaningEn": "Must choose between two unpleasant things",
+      "meaningBn": "উভয় সংকটে পড়া",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 95,
+      "idiom": "Once in a blue moon",
+      "meaningEn": "Very rarely",
+      "meaningBn": "খুব কদাচিৎ / অমাবস্যার চাঁদ",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 96,
+      "idiom": "Out of the blue",
+      "meaningEn": "Unexpectedly",
+      "meaningBn": "আকস্মিকভাবে / বিনা মেঘে বজ্রপাত",
+      "category": "Time & Speed",
+      "note": "Compare with 'A bolt from the blue' (MCQ Q1)."
+    },
+    {
+      "num": 97,
+      "idiom": "Out of the question",
+      "meaningEn": "Impossible",
+      "meaningBn": "অসম্ভব",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 98,
+      "idiom": "Part and parcel",
+      "meaningEn": "An essential part",
+      "meaningBn": "অবিচ্ছেদ্য অংশ",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 99,
+      "idiom": "Pros and cons",
+      "meaningEn": "Advantages and disadvantages",
+      "meaningBn": "ভালো-মন্দ / পক্ষে-বিপক্ষে",
+      "category": "Everyday Speech",
+      "fixed": true,
+      "note": "Refined Bengali from 'খুঁটিনাটি' → পক্ষে-বিপক্ষে."
+    },
+    {
+      "num": 100,
+      "idiom": "Rank and file",
+      "meaningEn": "Ordinary members",
+      "meaningBn": "সাধারণ কর্মী",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 101,
+      "idiom": "Read between the lines",
+      "meaningEn": "To understand hidden meaning",
+      "meaningBn": "মর্মার্থ বোঝা",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 102,
+      "idiom": "Red tape",
+      "meaningEn": "Excessive official formalities",
+      "meaningBn": "লাল ফিতের ফাঁস (আমলাতান্ত্রিক জটিলতা)",
+      "category": "Everyday Speech",
+      "fixed": true,
+      "note": "Fixed scrambled scan order 'ফিতের ফাঁস লাল' → লাল ফিতের ফাঁস."
+    },
+    {
+      "num": 103,
+      "idiom": "Run-of-the-mill",
+      "meaningEn": "Ordinary / unexceptional",
+      "meaningBn": "সাধারণ / মামুলি",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 104,
+      "idiom": "Scot-free",
+      "meaningEn": "Without punishment",
+      "meaningBn": "শাস্তিহীনভাবে রেহাই পাওয়া",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 105,
+      "idiom": "See eye to eye",
+      "meaningEn": "To agree completely",
+      "meaningBn": "একমত হওয়া",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 106,
+      "idiom": "Small fry",
+      "meaningEn": "Unimportant person",
+      "meaningBn": "নগণ্য ব্যক্তি",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 107,
+      "idiom": "Smell a rat",
+      "meaningEn": "To suspect something is wrong",
+      "meaningBn": "সন্দেহ হওয়া",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 108,
+      "idiom": "Spick and span",
+      "meaningEn": "Neat and clean",
+      "meaningBn": "পরিষ্কার-পরিচ্ছন্ন",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 109,
+      "idiom": "Spread like wildfire",
+      "meaningEn": "Spread very quickly",
+      "meaningBn": "দাবানলের মতো ছড়িয়ে পড়া",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 110,
+      "idiom": "Storm in a teacup",
+      "meaningEn": "Much excitement over a small matter",
+      "meaningBn": "তুচ্ছ বিষয় নিয়ে হইচই",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 111,
+      "idiom": "Swan song",
+      "meaningEn": "Last work of an artist before death",
+      "meaningBn": "শেষ কাজ",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 112,
+      "idiom": "Take heart",
+      "meaningEn": "To feel encouraged",
+      "meaningBn": "সাহসী হওয়া",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 113,
+      "idiom": "The green-eyed monster",
+      "meaningEn": "Jealousy",
+      "meaningBn": "হিংসা",
+      "category": "Mind & Behavior",
+      "note": "Popularized by Shakespeare's Othello."
+    },
+    {
+      "num": 114,
+      "idiom": "Through thick and thin",
+      "meaningEn": "In all conditions, good or bad",
+      "meaningBn": "সুখে-দুঃখে সব সময়",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 115,
+      "idiom": "To be at sea",
+      "meaningEn": "To be confused",
+      "meaningBn": "হতবুদ্ধি হওয়া",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 116,
+      "idiom": "To bell the cat",
+      "meaningEn": "To take a lead in a dangerous task",
+      "meaningBn": "বিপদের ঝুঁকি নেওয়া",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 117,
+      "idiom": "To blow a fuse",
+      "meaningEn": "To get very angry",
+      "meaningBn": "ভীষণ রেগে যাওয়া",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 119,
+      "idiom": "To burn one's boats",
+      "meaningEn": "To leave no way back",
+      "meaningBn": "ফেরার পথ বন্ধ করে দেওয়া",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 120,
+      "idiom": "To carry the day",
+      "meaningEn": "To win",
+      "meaningBn": "জয়লাভ করা",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 121,
+      "idiom": "To cost an arm and a leg",
+      "meaningEn": "Very expensive",
+      "meaningBn": "অত্যন্ত ব্যয়বহুল / চড়া দাম",
+      "category": "Money & Effort",
+      "fixed": true,
+      "note": "Book Bengali wrote 'মূল্যবান' (precious); fixed to ব্যয়বহুল (expensive) matching Q42."
+    },
+    {
+      "num": 122,
+      "idiom": "To cut the Gordian knot",
+      "meaningEn": "To solve a difficult problem quickly and decisively",
+      "meaningBn": "কঠিন সমস্যার দ্রুত সমাধান করা",
+      "category": "Ease & Difficulty",
+      "fixed": true,
+      "note": "Fixed book typo 'সহজ Slove করা' → দ্রুত সমাধান করা."
+    },
+    {
+      "num": 123,
+      "idiom": "To grease someone's palm",
+      "meaningEn": "To bribe someone",
+      "meaningBn": "ঘুষ দেওয়া",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 124,
+      "idiom": "To keep someone at bay",
+      "meaningEn": "To keep someone at a distance",
+      "meaningBn": "দূরে রাখা বা ঠেকিয়ে রাখা",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 125,
+      "idiom": "To lead someone up the garden path",
+      "meaningEn": "To deceive someone",
+      "meaningBn": "প্রতারিত করা বা ভুল পথে চালিত করা",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 126,
+      "idiom": "To leave in the lurch",
+      "meaningEn": "To desert someone in trouble",
+      "meaningBn": "বিপদের সময় কাউকে ত্যাগ করা",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 127,
+      "idiom": "To make a mountain out of a molehill",
+      "meaningEn": "To exaggerate a small problem",
+      "meaningBn": "তিলকে তাল করা",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 128,
+      "idiom": "To pay through the nose",
+      "meaningEn": "To pay an extremely high price",
+      "meaningBn": "চড়া দাম দেওয়া",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 129,
+      "idiom": "To play second fiddle",
+      "meaningEn": "To take a subordinate position",
+      "meaningBn": "গৌণ ভূমিকা পালন করা",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 130,
+      "idiom": "To pull someone's leg",
+      "meaningEn": "To tease or joke playfully with someone",
+      "meaningBn": "ঠাট্টা করা বা মজা করা",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 131,
+      "idiom": "To spill the beans",
+      "meaningEn": "To reveal a secret (prematurely or intentionally)",
+      "meaningBn": "গোপন তথ্য ফাঁস করে দেওয়া",
+      "category": "Secrets, Lies & Betrayal",
+      "note": "Compare with 'Let the cat out of the bag' (accidental slip)."
+    },
+    {
+      "num": 132,
+      "idiom": "To take with a grain of salt",
+      "meaningEn": "To doubt the truth / be skeptical",
+      "meaningBn": "পুরোপুরি বিশ্বাস না করা",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 133,
+      "idiom": "To throw cold water on",
+      "meaningEn": "To discourage",
+      "meaningBn": "নিরুৎসাহিত করা",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 134,
+      "idiom": "To turn a deaf ear to",
+      "meaningEn": "To ignore",
+      "meaningBn": "কর্ণপাত না করা",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 135,
+      "idiom": "To turn over a new leaf",
+      "meaningEn": "To change behavior for the better",
+      "meaningBn": "নতুন করে শুরু করা বা ভালো হওয়া",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 136,
+      "idiom": "To wash one's hands of",
+      "meaningEn": "To refuse to be responsible for",
+      "meaningBn": "দায় ঝেড়ে ফেলা",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 137,
+      "idiom": "Under a cloud",
+      "meaningEn": "Under suspicion",
+      "meaningBn": "সন্দেহের তালিকায় থাকা",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 138,
+      "idiom": "Up to the mark",
+      "meaningEn": "Of standard quality",
+      "meaningBn": "আশানুরূপ বা মানসম্মত",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 139,
+      "idiom": "Uphill task",
+      "meaningEn": "A very difficult task",
+      "meaningBn": "অতি কঠিন কাজ",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 140,
+      "idiom": "Vanish into thin air",
+      "meaningEn": "To disappear completely",
+      "meaningBn": "বাতাসে মিলিয়ে যাওয়া বা অদৃশ্য হওয়া",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 141,
+      "idiom": "Well-to-do",
+      "meaningEn": "Wealthy / prosperous",
+      "meaningBn": "সচ্ছল বা ধনী",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 142,
+      "idiom": "White elephant",
+      "meaningEn": "A costly but useless possession",
+      "meaningBn": "বহুমূল্য কিন্তু অকেজো বস্তু",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 143,
+      "idiom": "With flying colors",
+      "meaningEn": "Very successfully",
+      "meaningBn": "গৌরবোজ্জ্বল সাফল্যের সাথে",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 144,
+      "idiom": "Yeoman's service",
+      "meaningEn": "Excellent, loyal work",
+      "meaningBn": "চমৎকার সেবা বা কাজ",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 145,
+      "idiom": "A man of letters",
+      "meaningEn": "A scholar",
+      "meaningBn": "পণ্ডিত ব্যক্তি",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 147,
+      "idiom": "Beat the air",
+      "meaningEn": "Make useless efforts",
+      "meaningBn": "বৃথা চেষ্টা করা",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 148,
+      "idiom": "Bed of thorns",
+      "meaningEn": "A life of difficulty",
+      "meaningBn": "কণ্টকশয্যা",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 149,
+      "idiom": "Beside the mark",
+      "meaningEn": "Irrelevant",
+      "meaningBn": "অপ্রাসঙ্গিক",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 150,
+      "idiom": "Bird of passage",
+      "meaningEn": "One who stays for a short time / temporary visitor",
+      "meaningBn": "যাযাবর / ক্ষণস্থায়ী অতিথি",
+      "category": "Time & Speed",
+      "note": "Also literally a migratory bird."
+    },
+    {
+      "num": 151,
+      "idiom": "Call in question",
+      "meaningEn": "To doubt",
+      "meaningBn": "সন্দেহ করা",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 152,
+      "idiom": "Carry weight",
+      "meaningEn": "To be influential",
+      "meaningBn": "গুরুত্ব থাকা",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 153,
+      "idiom": "Come to grief",
+      "meaningEn": "To suffer",
+      "meaningBn": "বিপদে পড়া",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 154,
+      "idiom": "Fair-weather friend",
+      "meaningEn": "A friend in good times only",
+      "meaningBn": "সুসময়ের বন্ধু",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 155,
+      "idiom": "Get the sack",
+      "meaningEn": "To be dismissed from a job",
+      "meaningBn": "কাজ থেকে বরখাস্ত হওয়া",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 156,
+      "idiom": "In the long run",
+      "meaningEn": "Eventually",
+      "meaningBn": "পরিণামে",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 157,
+      "idiom": "Keep an eye on",
+      "meaningEn": "To watch carefully",
+      "meaningBn": "নজরে রাখা",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 158,
+      "idiom": "Lame excuse",
+      "meaningEn": "Unsatisfactory explanation",
+      "meaningBn": "বাজে ওজর",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 159,
+      "idiom": "Man of his word",
+      "meaningEn": "A person who keeps promises",
+      "meaningBn": "এক কথার মানুষ",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 160,
+      "idiom": "Of no avail",
+      "meaningEn": "Useless",
+      "meaningBn": "বৃথা",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 161,
+      "idiom": "Put up with",
+      "meaningEn": "To tolerate",
+      "meaningBn": "সহ্য করা",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 162,
+      "idiom": "Set the Thames on fire",
+      "meaningEn": "To do something remarkable",
+      "meaningBn": "অবাক করার মতো কিছু করা",
+      "category": "Ease & Difficulty",
+      "fixed": true,
+      "note": "Book garbled as 'Set sets on fire'! Real idiom: Set the Thames (or world) on fire."
+    },
+    {
+      "num": 163,
+      "idiom": "Take to task",
+      "meaningEn": "To scold / reprimand",
+      "meaningBn": "তিরস্কার করা",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 164,
+      "idiom": "Under the thumb of",
+      "meaningEn": "Under the control of",
+      "meaningBn": "বশীভূত হওয়া",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 165,
+      "idiom": "Wide of the mark",
+      "meaningEn": "Inaccurate",
+      "meaningBn": "লক্ষ্যভ্রষ্ট বা ভুল",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 166,
+      "idiom": "A dead heat",
+      "meaningEn": "A tie in a race",
+      "meaningBn": "অমীমাংসিত দৌড় বা প্রতিযোগিতা",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 167,
+      "idiom": "An eye-wash",
+      "meaningEn": "A pretense / showy deception",
+      "meaningBn": "লোকদেখানো বা ধোঁকা",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 168,
+      "idiom": "Backstairs influence",
+      "meaningEn": "Improper, secret influence",
+      "meaningBn": "অসৎ উপায়ে প্রভাব খাটানো",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 169,
+      "idiom": "Bad blood",
+      "meaningEn": "Ill feeling / bitter resentment",
+      "meaningBn": "তিক্ত সম্পর্ক",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 170,
+      "idiom": "Bag and baggage",
+      "meaningEn": "With all belongings",
+      "meaningBn": "তল্পিতল্পাসহ",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 171,
+      "idiom": "Between Scylla and Charybdis",
+      "meaningEn": "Between two equally dangerous choices",
+      "meaningBn": "দুই বিপদের মাঝে",
+      "category": "Conflict & Danger",
+      "note": "Classical twin of 'Between the devil and the deep sea' (#31)."
+    },
+    {
+      "num": 172,
+      "idiom": "By word of mouth",
+      "meaningEn": "Orally",
+      "meaningBn": "মৌখিকভাবে",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 173,
+      "idiom": "Capital punishment",
+      "meaningEn": "Death penalty",
+      "meaningBn": "মৃত্যুদণ্ড",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 174,
+      "idiom": "Double dealing",
+      "meaningEn": "Deceitful behavior",
+      "meaningBn": "কপটতা",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 175,
+      "idiom": "Face the music",
+      "meaningEn": "To face criticism or punishment",
+      "meaningBn": "তিরস্কার বা শাস্তির মুখোমুখি হওয়া",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 176,
+      "idiom": "Fall flat",
+      "meaningEn": "To have no effect",
+      "meaningBn": "কোনো ফল না হওয়া",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 177,
+      "idiom": "Flash in the pan",
+      "meaningEn": "Sudden but brief success",
+      "meaningBn": "ক্ষণস্থায়ী সাফল্য",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 178,
+      "idiom": "Go through fire and water",
+      "meaningEn": "To undergo any risk",
+      "meaningBn": "চরম বিপদের ঝুঁকি নেওয়া",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 179,
+      "idiom": "Hand to mouth",
+      "meaningEn": "Living with great financial difficulty",
+      "meaningBn": "দিন আনা দিন খাওয়া",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 180,
+      "idiom": "Hard of hearing",
+      "meaningEn": "Slightly deaf",
+      "meaningBn": "কানে খাটো",
+      "category": "Everyday Speech"
+    },
+    {
+      "num": 181,
+      "idiom": "High and low",
+      "meaningEn": "Everywhere",
+      "meaningBn": "সর্বত্র",
+      "category": "Everyday Speech",
+      "note": "Synonym pair: Far and wide (#60)."
+    },
+    {
+      "num": 182,
+      "idiom": "In a fix",
+      "meaningEn": "In a difficult situation",
+      "meaningBn": "সমস্যায় পড়া",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 183,
+      "idiom": "In the teeth of",
+      "meaningEn": "In spite of strong opposition",
+      "meaningBn": "প্রতিকূলতা সত্ত্বেও",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 184,
+      "idiom": "Knotty problem",
+      "meaningEn": "Difficult problem",
+      "meaningBn": "জটিল সমস্যা",
+      "category": "Ease & Difficulty"
+    },
+    {
+      "num": 185,
+      "idiom": "Look down upon",
+      "meaningEn": "To despise",
+      "meaningBn": "ঘৃণা করা বা নিচু চোখে দেখা",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 186,
+      "idiom": "Make up one's mind",
+      "meaningEn": "To decide",
+      "meaningBn": "মনস্থির করা",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 187,
+      "idiom": "Move heaven and earth",
+      "meaningEn": "To try one's absolute best",
+      "meaningBn": "আপ্রাণ চেষ্টা করা",
+      "category": "Money & Effort"
+    },
+    {
+      "num": 188,
+      "idiom": "On the wane",
+      "meaningEn": "Declining",
+      "meaningBn": "হ্রাস পাওয়া",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 189,
+      "idiom": "Open secret",
+      "meaningEn": "Known to all though meant to be secret",
+      "meaningBn": "যা সবার জানা",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 190,
+      "idiom": "Out of sorts",
+      "meaningEn": "Slightly unwell or irritable",
+      "meaningBn": "শরীর বা মেজাজ ভালো না থাকা",
+      "category": "Mind & Behavior",
+      "fixed": true,
+      "note": "Fixed book wording 'শরীরটা মেজাজটা' → শরীর বা মেজাজ."
+    },
+    {
+      "num": 191,
+      "idiom": "Poke one's nose into",
+      "meaningEn": "To interfere",
+      "meaningBn": "অন্যের বিষয়ে নাক গলানো",
+      "category": "Mind & Behavior"
+    },
+    {
+      "num": 192,
+      "idiom": "Red-handed",
+      "meaningEn": "In the act of committing a crime",
+      "meaningBn": "হাতেনাতে ধরা পড়া",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 193,
+      "idiom": "Set one's face against",
+      "meaningEn": "To oppose strongly",
+      "meaningBn": "তীব্র বিরোধিতা করা",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 194,
+      "idiom": "Snake in the grass",
+      "meaningEn": "A secret enemy",
+      "meaningBn": "গোপন শত্রু",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 195,
+      "idiom": "For and against",
+      "meaningEn": "The pros and cons",
+      "meaningBn": "পক্ষে-বিপক্ষে",
+      "category": "Everyday Speech",
+      "fixed": true,
+      "note": "Refined Bengali gloss from 'খুঁটিনাটি' → পক্ষে-বিপক্ষে."
+    },
+    {
+      "num": 196,
+      "idiom": "To take to one's heels",
+      "meaningEn": "To run away",
+      "meaningBn": "চম্পট দেওয়া বা পালানো",
+      "category": "Conflict & Danger"
+    },
+    {
+      "num": 197,
+      "idiom": "To throw dust in one's eyes",
+      "meaningEn": "To deceive",
+      "meaningBn": "চোখে ধুলো দেওয়া",
+      "category": "Secrets, Lies & Betrayal",
+      "fixed": true,
+      "note": "Fixed Bengali spelling 'ধূলো' → ধুলো."
+    },
+    {
+      "num": 198,
+      "idiom": "Under the weather",
+      "meaningEn": "Feeling sick",
+      "meaningBn": "অসুস্থ বোধ করা",
+      "category": "Everyday Speech",
+      "note": "Synonym pair: Out of sorts (#190)."
+    },
+    {
+      "num": 199,
+      "idiom": "Ups and downs",
+      "meaningEn": "Good and bad times",
+      "meaningBn": "উত্থান-পতন",
+      "category": "Time & Speed"
+    },
+    {
+      "num": 200,
+      "idiom": "Washing dirty linen in public",
+      "meaningEn": "Discussing private matters openly",
+      "meaningBn": "ঘরের কথা বাইরে প্রকাশ করা",
+      "category": "Secrets, Lies & Betrayal"
+    },
+    {
+      "num": 201,
+      "idiom": "A bolt from the blue",
+      "meaningEn": "An unexpected and unpleasant event",
+      "meaningBn": "বিনা মেঘে বজ্রপাত (অপ্রত্যাশিত বিপদ)",
+      "category": "High-Yield MCQ Extras",
+      "note": "MCQ Q1. Compare with 'Out of the blue' (#96)."
+    },
+    {
+      "num": 202,
+      "idiom": "To kill two birds with one stone",
+      "meaningEn": "To achieve two things with one action",
+      "meaningBn": "এক ঢিলে দুই পাখি মারা",
+      "category": "High-Yield MCQ Extras",
+      "note": "MCQ Q32."
+    },
+    {
+      "num": 203,
+      "idiom": "Up in the air",
+      "meaningEn": "Uncertain or not yet decided",
+      "meaningBn": "অনিশ্চিত বা অমীমাংসিত",
+      "category": "High-Yield MCQ Extras",
+      "note": "MCQ Q39."
+    },
+    {
+      "num": 204,
+      "idiom": "Bite the bullet",
+      "meaningEn": "To accept something difficult or unpleasant bravely",
+      "meaningBn": "কঠিন পরিস্থিতি সাহস করে মেনে নেওয়া",
+      "category": "High-Yield MCQ Extras",
+      "note": "MCQ Q40."
+    },
+    {
+      "num": 205,
+      "idiom": "Go the extra mile",
+      "meaningEn": "To make more effort than expected",
+      "meaningBn": "প্রত্যাশার চেয়েও বেশি পরিশ্রম করা",
+      "category": "High-Yield MCQ Extras",
+      "note": "MCQ Q44."
+    },
+    {
+      "num": 206,
+      "idiom": "Hanging by a thread",
+      "meaningEn": "In a very risky or precarious situation",
+      "meaningBn": "খুব বিপজ্জনক বা নাজুক অবস্থায় থাকা",
+      "category": "High-Yield MCQ Extras",
+      "note": "MCQ Q45."
+    },
+    {
+      "num": 207,
+      "idiom": "Let the cat out of the bag",
+      "meaningEn": "To reveal a secret accidentally",
+      "meaningBn": "অজান্তে গোপন তথ্য ফাঁস করা",
+      "category": "High-Yield MCQ Extras",
+      "note": "MCQ Q46. Pair with 'Spill the beans' (#131)."
+    },
+    {
+      "num": 208,
+      "idiom": "Rule of thumb",
+      "meaningEn": "A broad, practical principle from experience",
+      "meaningBn": "সাধারণ অভিজ্ঞতানির্ভর নিয়ম",
+      "category": "High-Yield MCQ Extras",
+      "note": "MCQ Q48."
+    },
+    {
+      "num": 209,
+      "idiom": "Steal someone's thunder",
+      "meaningEn": "To take credit for someone else's work",
+      "meaningBn": "অন্যের কৃতিত্ব নিজে নেওয়া",
+      "category": "High-Yield MCQ Extras",
+      "note": "MCQ Q49."
+    },
+    {
+      "num": 210,
+      "idiom": "The ball is in your court",
+      "meaningEn": "It is up to you to take the next step",
+      "meaningBn": "পরবর্তী সিদ্ধান্ত নেওয়ার দায়িত্ব আপনার",
+      "category": "High-Yield MCQ Extras",
+      "note": "MCQ Q50."
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "idi_q1",
+      "prompt": "\"A bolt from the blue\" means —",
+      "options": [
+        "A source of joy",
+        "A thunderstorm",
+        "An unexpected and unpleasant event",
+        "A delayed event"
+      ],
+      "answer": "An unexpected and unpleasant event",
+      "explainBn": "যেন পরিষ্কার আকাশ থেকে হঠাৎ বজ্রপাত—অপ্রত্যাশিত ও আকস্মিক ঘটনা বা বিপদ।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q2",
+      "prompt": "\"At the eleventh hour\" means —",
+      "options": [
+        "At the last moment",
+        "Exactly at 11 o'clock",
+        "Early in the morning",
+        "At the beginning"
+      ],
+      "answer": "At the last moment",
+      "explainBn": "একদম শেষ মুহূর্তে (At the last possible moment)।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q3",
+      "prompt": "\"Apple of discord\" means —",
+      "options": [
+        "A delicious fruit",
+        "A cause of quarrel",
+        "To be very healthy",
+        "A gift from a friend"
+      ],
+      "answer": "A cause of quarrel",
+      "explainBn": "বিবাদের কারণ বা ঝগড়ার মূল উৎস (Cause of dispute/quarrel)।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q4",
+      "prompt": "\"To beat about the bush\" means —",
+      "options": [
+        "To clean the garden",
+        "To face a challenge directly",
+        "To plant a tree",
+        "To talk in a roundabout way"
+      ],
+      "answer": "To talk in a roundabout way",
+      "explainBn": "আসল কথা না বলে ঘুরিয়ে-ফিরিয়ে কথা বলা (US variant: beat around the bush)।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q5",
+      "prompt": "\"To burn the midnight oil\" means —",
+      "options": [
+        "To save electricity",
+        "To cook dinner",
+        "To work or study late into the night",
+        "To be very lazy"
+      ],
+      "answer": "To work or study late into the night",
+      "explainBn": "পরীক্ষা বা কাজের জন্য গভীর রাত পর্যন্ত পড়াশোনা বা পরিশ্রম করা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q6",
+      "prompt": "\"By leaps and bounds\" means —",
+      "options": [
+        "Very rapidly",
+        "Very slowly",
+        "With great difficulty",
+        "Without any progress"
+      ],
+      "answer": "Very rapidly",
+      "explainBn": "খুব দ্রুত গতিতে উন্নতি করা বা বেড়ে ওঠা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q7",
+      "prompt": "\"To call it a day\" means —",
+      "options": [
+        "To start a new project",
+        "To decide to stop working on something",
+        "To name a day",
+        "To celebrate a birthday"
+      ],
+      "answer": "To decide to stop working on something",
+      "explainBn": "সেদিনের মতো কাজ বন্ধ করার সিদ্ধান্ত নেওয়া।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Fixed spelling 'নেয়াকে' → নেওয়া।"
+    },
+    {
+      "id": "idi_q8",
+      "prompt": "\"A cock and bull story\" means —",
+      "options": [
+        "A story about animals",
+        "An interesting story",
+        "A true incident",
+        "An absurd and unlikely story"
+      ],
+      "answer": "An absurd and unlikely story",
+      "explainBn": "বিশ্বাসযোগ্য নয় এমন বানোয়াট বা আষাঢ়ে গল্প।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q9",
+      "prompt": "\"To cry for the moon\" means —",
+      "options": [
+        "To be very sad",
+        "To look at the stars",
+        "To wish for something impossible",
+        "To have a nightmare"
+      ],
+      "answer": "To wish for something impossible",
+      "explainBn": "অসম্ভব কিছু চাওয়া বা দাবি করা যা পাওয়া সম্ভব নয়।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Refined Bengali from Q9 to match p. 458's sharper definition."
+    },
+    {
+      "id": "idi_q10",
+      "prompt": "\"A dark horse\" means —",
+      "options": [
+        "An unexpected winner",
+        "A horse that is black",
+        "A very fast runner",
+        "A wicked person"
+      ],
+      "answer": "An unexpected winner",
+      "explainBn": "এমন কেউ যাকে কেউ জিতবে ভাবেনি, কিন্তু শেষ পর্যন্ত জিতে যায়।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q11",
+      "prompt": "\"To eat humble pie\" means —",
+      "options": [
+        "To enjoy a meal",
+        "To be very proud",
+        "To be hungry",
+        "To apologize or admit defeat"
+      ],
+      "answer": "To apologize or admit defeat",
+      "explainBn": "নিজের ভুল স্বীকার করে বিনয়ের সাথে ক্ষমা চাওয়া।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q12",
+      "prompt": "\"A fish out of water\" means —",
+      "options": [
+        "To be in a comfortable position",
+        "To be in an uncomfortable situation",
+        "To go swimming",
+        "To be very active"
+      ],
+      "answer": "To be in an uncomfortable situation",
+      "explainBn": "অস্বস্তিকর বা অপরিচিত পরিবেশে থাকা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q13",
+      "prompt": "\"Gift of the gab\" means —",
+      "options": [
+        "To have a good memory",
+        "To be very silent",
+        "Talent for speaking fluently",
+        "An expensive gift"
+      ],
+      "answer": "Talent for speaking fluently",
+      "explainBn": "খুব সুন্দর ও সাবলীলভাবে কথা বলার ক্ষমতা।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Fixed book typo 'A expensive gift' → An expensive gift."
+    },
+    {
+      "id": "idi_q14",
+      "prompt": "\"To grease someone's palm\" means —",
+      "options": [
+        "To bribe someone",
+        "To help someone",
+        "To clean someone's hand",
+        "To shake hands"
+      ],
+      "answer": "To bribe someone",
+      "explainBn": "কাউকে ঘুষ দেওয়া।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Standardized spelling 'দেয়া' → দেওয়া।"
+    },
+    {
+      "id": "idi_q15",
+      "prompt": "\"In a nutshell\" means —",
+      "options": [
+        "Inside a fruit",
+        "In a difficult situation",
+        "To be very small",
+        "In very brief form"
+      ],
+      "answer": "In very brief form",
+      "explainBn": "খুব সংক্ষেপে বা অল্প কথায় বলা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q16",
+      "prompt": "\"To keep an eye on\" means —",
+      "options": [
+        "To close one's eyes",
+        "To watch carefully",
+        "To ignore someone",
+        "To look at the mirror"
+      ],
+      "answer": "To watch carefully",
+      "explainBn": "কারও ওপর বা কোনো কিছুর ওপর নজর রাখা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q17",
+      "prompt": "\"Once in a blue moon\" means —",
+      "options": [
+        "Frequently",
+        "On a full moon day",
+        "Very rarely",
+        "Every night"
+      ],
+      "answer": "Very rarely",
+      "explainBn": "যা খুব কম ঘটে বা প্রায় ঘটেই না (অমাবস্যার চাঁদ)।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q18",
+      "prompt": "\"To pull someone's leg\" means —",
+      "options": [
+        "To tease or joke with someone",
+        "To help someone walk",
+        "To run fast",
+        "To hurt someone"
+      ],
+      "answer": "To tease or joke with someone",
+      "explainBn": "কারও সাথে মজা করা বা ঠাট্টা করা।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Focused explanation on playful teasing rather than trickery."
+    },
+    {
+      "id": "idi_q19",
+      "prompt": "\"Red-letter day\" means —",
+      "options": [
+        "A day spent writing letters",
+        "A day of danger",
+        "A very boring day",
+        "An important or memorable day"
+      ],
+      "answer": "An important or memorable day",
+      "explainBn": "একটি খুব গুরুত্বপূর্ণ বা স্মরণীয় দিন।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q20",
+      "prompt": "\"To smell a rat\" means —",
+      "options": [
+        "To catch a rat",
+        "To suspect something is wrong",
+        "To have a bad sense of smell",
+        "To clean the house"
+      ],
+      "answer": "To suspect something is wrong",
+      "explainBn": "সন্দেহ হওয়া বা বুঝতে পারা যে কোথাও কোনো গোলমাল আছে।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q21",
+      "prompt": "\"To turn over a new leaf\" means —",
+      "options": [
+        "To plant a tree",
+        "To read a book",
+        "To change for the better",
+        "To fail in an exam"
+      ],
+      "answer": "To change for the better",
+      "explainBn": "খারাপ অভ্যাস ছেড়ে নতুনভাবে ভালো হয়ে শুরু করা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q22",
+      "prompt": "\"Under the weather\" means —",
+      "options": [
+        "To feel slightly ill",
+        "To enjoy the rain",
+        "To travel abroad",
+        "To be very happy"
+      ],
+      "answer": "To feel slightly ill",
+      "explainBn": "শরীর একটু খারাপ বা অসুস্থ বোধ করা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q23",
+      "prompt": "\"Wild goose chase\" means —",
+      "options": [
+        "To catch a bird",
+        "A successful hunt",
+        "A profitable business",
+        "A useless or hopeless search"
+      ],
+      "answer": "A useless or hopeless search",
+      "explainBn": "বৃথা চেষ্টা বা এমন কিছু খোঁজা যা পাওয়া সম্ভব নয়।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q24",
+      "prompt": "\"To bell the cat\" means —",
+      "options": [
+        "To pet a cat",
+        "To take a great personal risk",
+        "To play music",
+        "To be afraid of cats"
+      ],
+      "answer": "To take a great personal risk",
+      "explainBn": "বিপদ জেনেও কোনো কঠিন কাজে সবার আগে ঝুঁকি নেওয়া।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q25",
+      "prompt": "\"A bed of roses\" means —",
+      "options": [
+        "To sleep in a garden",
+        "A difficult path",
+        "An easy and comfortable situation",
+        "To be surrounded by flowers"
+      ],
+      "answer": "An easy and comfortable situation",
+      "explainBn": "খুবই আরামদায়ক বা সহজ পরিস্থিতি।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q26",
+      "prompt": "\"Black sheep\" means —",
+      "options": [
+        "A person who is a disgrace to a family",
+        "A useful animal",
+        "A very rich person",
+        "A rare species"
+      ],
+      "answer": "A person who is a disgrace to a family",
+      "explainBn": "কুলাঙ্গার—যার জন্য পরিবার বা দলের সম্মান যায়।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q27",
+      "prompt": "\"Bone of contention\" means —",
+      "options": [
+        "A part of the skeleton",
+        "A strong bond",
+        "A tasty dish",
+        "A subject of dispute or quarrel"
+      ],
+      "answer": "A subject of dispute or quarrel",
+      "explainBn": "বিবাদের বা ঝগড়ার মূল কারণ।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q28",
+      "prompt": "\"By hook or by crook\" means —",
+      "options": [
+        "By any means, fair or foul",
+        "With great effort",
+        "To be very honest",
+        "To use a fishing rod"
+      ],
+      "answer": "By any means, fair or foul",
+      "explainBn": "ভালো বা মন্দের তোয়াক্কা না করে যেকোনো উপায়ে কাজ হাসিল করা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q29",
+      "prompt": "\"Crocodile tears\" means —",
+      "options": [
+        "To be very sad",
+        "Tears of joy",
+        "False display of grief",
+        "A sign of true friendship"
+      ],
+      "answer": "False display of grief",
+      "explainBn": "মায়া-কান্না বা মিথ্যে শোক প্রকাশ করা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q30",
+      "prompt": "\"To face the music\" means —",
+      "options": [
+        "To accept the unpleasant consequences",
+        "To listen to a song",
+        "To become a musician",
+        "To dance at a party"
+      ],
+      "answer": "To accept the unpleasant consequences",
+      "explainBn": "নিজের কৃতকর্মের জন্য শাস্তি বা সমালোচনার মুখোমুখি হওয়া।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q31",
+      "prompt": "\"In cold blood\" means —",
+      "options": [
+        "During winter",
+        "To feel very cold",
+        "To have a disease",
+        "Deliberately and without feeling"
+      ],
+      "answer": "Deliberately and without feeling",
+      "explainBn": "নির্মমভাবে বা ঠান্ডা মাথায় কোনো অপরাধ করা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q32",
+      "prompt": "\"To kill two birds with one stone\" means —",
+      "options": [
+        "To waste time",
+        "To achieve two things with one action",
+        "To be a good hunter",
+        "To do something cruel"
+      ],
+      "answer": "To achieve two things with one action",
+      "explainBn": "এক ঢিলে দুই পাখি মারা—এক প্রচেষ্টায় দুটি কাজ হাসিল করা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q33",
+      "prompt": "\"Maiden speech\" means —",
+      "options": [
+        "A long speech",
+        "A speech given by a girl",
+        "The first speech of a person",
+        "A boring speech"
+      ],
+      "answer": "The first speech of a person",
+      "explainBn": "কোনো ব্যক্তির দেওয়া প্রথম আনুষ্ঠানিক বক্তৃতা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q34",
+      "prompt": "\"To make both ends meet\" means —",
+      "options": [
+        "To live within one's income",
+        "To join two ropes",
+        "To travel around the world",
+        "To be very wealthy"
+      ],
+      "answer": "To live within one's income",
+      "explainBn": "সামান্য আয়ে কোনো রকমে আয়-ব্যয় সামলানো।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q35",
+      "prompt": "\"A piece of cake\" means —",
+      "options": [
+        "A slice of food",
+        "A difficult task",
+        "A birthday celebration",
+        "Something very easy to do"
+      ],
+      "answer": "Something very easy to do",
+      "explainBn": "অত্যন্ত সহজ কোনো কাজ।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q36",
+      "prompt": "\"To spill the beans\" means —",
+      "options": [
+        "To cook vegetables",
+        "To reveal a secret prematurely or accidentally",
+        "To be very clumsy",
+        "To waste food"
+      ],
+      "answer": "To reveal a secret prematurely or accidentally",
+      "explainBn": "গোপন কথা অকালে বা ভুলবশত ফাঁস করে দেওয়া।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Can be premature/intentional too (compare with Q46)."
+    },
+    {
+      "id": "idi_q37",
+      "prompt": "\"Through thick and thin\" means —",
+      "options": [
+        "To become slim",
+        "To travel through a forest",
+        "Under all circumstances, good or bad",
+        "To be very inconsistent"
+      ],
+      "answer": "Under all circumstances, good or bad",
+      "explainBn": "সুখে-দুঃখে, ভালো-মন্দ সব পরিস্থিতিতেই অবিচল থাকা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q38",
+      "prompt": "\"To hit the nail on the head\" means —",
+      "options": [
+        "To say or do exactly the right thing",
+        "To work as a carpenter",
+        "To hurt oneself",
+        "To be very violent"
+      ],
+      "answer": "To say or do exactly the right thing",
+      "explainBn": "একদম সঠিক কথা বলা বা আসল কারণটি খুঁজে বের করা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q39",
+      "prompt": "\"Up in the air\" means —",
+      "options": [
+        "To fly a plane",
+        "To be very tall",
+        "To be very happy",
+        "Uncertain or not yet decided"
+      ],
+      "answer": "Uncertain or not yet decided",
+      "explainBn": "কোনো বিষয় অনিশ্চিত বা অমীমাংসিত থাকা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q40",
+      "prompt": "\"Bite the bullet\" means —",
+      "options": [
+        "To be shot",
+        "To accept something difficult or unpleasant",
+        "To eat something hard",
+        "To be very aggressive"
+      ],
+      "answer": "To accept something difficult or unpleasant",
+      "explainBn": "কঠিন বা অপ্রীতিকর পরিস্থিতিকে সাহস করে মেনে নেওয়া।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q41",
+      "prompt": "\"To break the ice\" means —",
+      "options": [
+        "To feel cold",
+        "To melt glaciers",
+        "To start a conversation in a tense situation",
+        "To end a friendship"
+      ],
+      "answer": "To start a conversation in a tense situation",
+      "explainBn": "অস্বস্তিকর নীরবতা ভেঙে কথাবার্তা শুরু করা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q42",
+      "prompt": "\"Cost an arm and a leg\" means —",
+      "options": [
+        "To be very expensive",
+        "To have an accident",
+        "To be very cheap",
+        "To lose a body part"
+      ],
+      "answer": "To be very expensive",
+      "explainBn": "অত্যন্ত দামি বা প্রচুর ব্যয়বহুল কিছু।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Standardized Bengali 'দামী' → দামি."
+    },
+    {
+      "id": "idi_q43",
+      "prompt": "\"French leave\" means —",
+      "options": [
+        "To go to France",
+        "A long holiday",
+        "To leave with honor",
+        "Absence without permission"
+      ],
+      "answer": "Absence without permission",
+      "explainBn": "অনুমতি ছাড়াই বা কাউকে না জানিয়ে কর্মস্থল থেকে চলে যাওয়া।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q44",
+      "prompt": "\"Go the extra mile\" means —",
+      "options": [
+        "To run a marathon",
+        "To make more effort than is expected",
+        "To be lost on the road",
+        "To travel to another city"
+      ],
+      "answer": "To make more effort than is expected",
+      "explainBn": "প্রত্যাশার চেয়েও বেশি পরিশ্রম বা চেষ্টা করা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q45",
+      "prompt": "\"Hanging by a thread\" means —",
+      "options": [
+        "To be a tailor",
+        "To sew a cloth",
+        "In a very risky or precarious situation",
+        "To be very strong"
+      ],
+      "answer": "In a very risky or precarious situation",
+      "explainBn": "খুবই বিপজ্জনক বা নাজুক অবস্থায় থাকা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q46",
+      "prompt": "\"Let the cat out of the bag\" means —",
+      "options": [
+        "To reveal a secret",
+        "To buy a pet",
+        "To lose a cat",
+        "To be very kind to animals"
+      ],
+      "answer": "To reveal a secret",
+      "explainBn": "মনের অজান্তে গোপন তথ্য প্রকাশ করে দেওয়া।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q47",
+      "prompt": "\"Miss the boat\" means —",
+      "options": [
+        "To be late for a trip",
+        "To sink in the water",
+        "To be a sailor",
+        "To miss an opportunity"
+      ],
+      "answer": "To miss an opportunity",
+      "explainBn": "দেরি করে ফেলার কারণে সুযোগ হাতছাড়া করা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q48",
+      "prompt": "\"Rule of thumb\" means —",
+      "options": [
+        "To be a dictator",
+        "A broad and practical principle",
+        "To measure something with a finger",
+        "To be very strict"
+      ],
+      "answer": "A broad and practical principle",
+      "explainBn": "সাধারণ অভিজ্ঞতার ওপর ভিত্তি করে তৈরি ব্যবহারিক নিয়ম।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q49",
+      "prompt": "\"Steal someone's thunder\" means —",
+      "options": [
+        "To be a thief",
+        "To cause a storm",
+        "To take credit for someone else's work",
+        "To be very loud"
+      ],
+      "answer": "To take credit for someone else's work",
+      "explainBn": "অন্যের কৃতিত্ব নিজে নিয়ে নেওয়া বা অন্যের গুরুত্ব কমিয়ে দেওয়া।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "idi_q50",
+      "prompt": "\"The ball is in your court\" means —",
+      "options": [
+        "It is up to you to take the next step",
+        "To play tennis",
+        "To lose a game",
+        "To be in a stadium"
+      ],
+      "answer": "It is up to you to take the next step",
+      "explainBn": "এখন পরবর্তী সিদ্ধান্ত নেওয়া বা কাজ করার দায়িত্ব আপনার।",
+      "category": "High-Yield 50 MCQs"
+    }
+  ]
+}

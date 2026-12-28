@@ -1,0 +1,2193 @@
+{
+  "id": "ch01_ows",
+  "subject": "English Only",
+  "chapter": 1,
+  "title": "One-Word Substitution",
+  "titleBn": "এক কথায় প্রকাশ",
+  "sourceNote": "Verified & corrected from Mission Panchayat 2026, Chapter 14 (pp. 445–456)",
+  "totalUnique": 243,
+  "categories": [
+    "Study and Sciences",
+    "Denoting Persons",
+    "Killings and Death",
+    "Systems and Government",
+    "Places",
+    "Phobias and Mania",
+    "Groups and Collections",
+    "General Important Words",
+    "High-Yield 50 MCQs"
+  ],
+  "items": [
+    {
+      "word": "Biology",
+      "meaningEn": "The study of living organisms",
+      "meaningBn": "জীববিদ্যা",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Botany",
+      "meaningEn": "The study of plants",
+      "meaningBn": "উদ্ভিদবিদ্যা",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Zoology",
+      "meaningEn": "The study of animals",
+      "meaningBn": "প্রাণিবিদ্যা",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Astronomy",
+      "meaningEn": "The study of stars and planets",
+      "meaningBn": "জ্যোতির্বিদ্যা",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Archaeology",
+      "meaningEn": "The study of ancient things and human remains",
+      "meaningBn": "প্রত্নতত্ত্ব",
+      "category": "Study and Sciences",
+      "fixed": true,
+      "note": "Book adds 'fossils', which strictly belong to Palaeontology."
+    },
+    {
+      "word": "Anthropology",
+      "meaningEn": "The study of human evolution and culture",
+      "meaningBn": "নৃবিজ্ঞান",
+      "category": "Study and Sciences",
+      "fixed": true,
+      "note": "Fixed PDF OCR typo 'unthropology' → Anthropology."
+    },
+    {
+      "word": "Ornithology",
+      "meaningEn": "The study of birds",
+      "meaningBn": "পক্ষীবিজ্ঞান",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Entomology",
+      "meaningEn": "The study of insects",
+      "meaningBn": "পতঙ্গবিজ্ঞান",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Philology",
+      "meaningEn": "The study of languages",
+      "meaningBn": "ভাষাবিজ্ঞান",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Meteorology",
+      "meaningEn": "The study of weather",
+      "meaningBn": "আবহাওয়াবিজ্ঞান",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Graphology",
+      "meaningEn": "The study of handwriting",
+      "meaningBn": "হস্তলিপি বিজ্ঞান",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Numismatics",
+      "meaningEn": "The study of coins and medals",
+      "meaningBn": "মুদ্রাতত্ত্ব",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Psychology",
+      "meaningEn": "The study of human mind",
+      "meaningBn": "মনোবিজ্ঞান",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Dermatology",
+      "meaningEn": "The study of skin diseases",
+      "meaningBn": "চর্মরোগ বিজ্ঞান",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Geology",
+      "meaningEn": "The study of rocks and the Earth's crust",
+      "meaningBn": "ভূতত্ত্ব",
+      "category": "Study and Sciences",
+      "fixed": true,
+      "note": "Book includes 'soil', whose specific study is Pedology."
+    },
+    {
+      "word": "Acoustics",
+      "meaningEn": "The study of sound",
+      "meaningBn": "শব্দবিজ্ঞান",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Calligraphy",
+      "meaningEn": "The art of beautiful handwriting",
+      "meaningBn": "লিপিশিল্প",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Theology",
+      "meaningEn": "The study of religion",
+      "meaningBn": "ধর্মতত্ত্ব",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Ophiology",
+      "meaningEn": "The study of snakes",
+      "meaningBn": "সর্পবিজ্ঞান",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Horology",
+      "meaningEn": "The science of time measurement",
+      "meaningBn": "কালমিতি",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Orography",
+      "meaningEn": "The study of mountains (relief & physical form)",
+      "meaningBn": "পর্বতবিদ্যা",
+      "category": "Study and Sciences",
+      "note": "General mountain study is also called Orology."
+    },
+    {
+      "word": "Oncology",
+      "meaningEn": "The study of cancer and tumors",
+      "meaningBn": "ক্যান্সার বিজ্ঞান",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Demography",
+      "meaningEn": "The study of population statistics",
+      "meaningBn": "জনমিতি",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Ichthyology",
+      "meaningEn": "The study of fishes",
+      "meaningBn": "মৎস্যবিজ্ঞান",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Cartography",
+      "meaningEn": "The art of map making",
+      "meaningBn": "মানচিত্রাঙ্কন",
+      "category": "Study and Sciences"
+    },
+    {
+      "word": "Optimist",
+      "meaningEn": "One who looks at the bright side",
+      "meaningBn": "আশাবাদী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Pessimist",
+      "meaningEn": "One who looks at the dark side",
+      "meaningBn": "হতাশাবাদী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Theist",
+      "meaningEn": "One who believes in God",
+      "meaningBn": "আস্তিক",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Atheist",
+      "meaningEn": "One who does not believe in God",
+      "meaningBn": "নাস্তিক",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Feminist",
+      "meaningEn": "One who works for the welfare of women",
+      "meaningBn": "নারীবাদী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Misanthrope",
+      "meaningEn": "A person who hates mankind",
+      "meaningBn": "মানববিদ্বেষী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Philanthropist",
+      "meaningEn": "A person who loves mankind",
+      "meaningBn": "মানবপ্রেমিক",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Misogynist",
+      "meaningEn": "One who hates women",
+      "meaningBn": "নারীবিদ্বেষী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Misogamist",
+      "meaningEn": "One who hates marriage",
+      "meaningBn": "বিবাহবিদ্বেষী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Illiterate",
+      "meaningEn": "A person who cannot read or write",
+      "meaningBn": "নিরক্ষর",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Polyglot",
+      "meaningEn": "One who speaks many languages",
+      "meaningBn": "বহুভাষী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Glutton",
+      "meaningEn": "One who eats too much",
+      "meaningBn": "পেটুক",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Cannibal",
+      "meaningEn": "One who eats human flesh",
+      "meaningBn": "নরখাদক",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Somnambulist",
+      "meaningEn": "One who walks in sleep",
+      "meaningBn": "নিদ্রাচর",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Somniloquist",
+      "meaningEn": "One who talks in sleep",
+      "meaningBn": "ঘুমে কথা বলা ব্যক্তি",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Omnipotent",
+      "meaningEn": "One who is all powerful",
+      "meaningBn": "সর্বশক্তিমান",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Omnipresent",
+      "meaningEn": "One who is present everywhere",
+      "meaningBn": "সর্বত্র বিদ্যমান",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Omniscient",
+      "meaningEn": "One who knows everything",
+      "meaningBn": "সর্বজ্ঞ",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Stoic",
+      "meaningEn": "One indifferent to pleasure or pain",
+      "meaningBn": "নির্বিকার",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Spokesman",
+      "meaningEn": "A person who speaks for others",
+      "meaningBn": "মুখপাত্র",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Astronomer",
+      "meaningEn": "One who studies stars",
+      "meaningBn": "জ্যোতির্বিজ্ঞানী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Recluse",
+      "meaningEn": "One who lives alone and avoids society",
+      "meaningBn": "নিঃসঙ্গচারী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Bibliophile",
+      "meaningEn": "A lover of books",
+      "meaningBn": "গ্রন্থানুরাগী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Pilgrim",
+      "meaningEn": "One who travels to a holy place",
+      "meaningBn": "তীর্থযাত্রী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Philatelist",
+      "meaningEn": "One who collects stamps",
+      "meaningBn": "ডাকটিকিট সংগ্রাহক",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Misologist",
+      "meaningEn": "One who hates knowledge",
+      "meaningBn": "জ্ঞানবিদ্বেষী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Sceptic",
+      "meaningEn": "One who always doubts",
+      "meaningBn": "সংশয়বাদী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Veteran",
+      "meaningEn": "A person with long experience",
+      "meaningBn": "অভিজ্ঞ ব্যক্তি",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Contemporary",
+      "meaningEn": "Living at the same time",
+      "meaningBn": "সমসাময়িক",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Litigant",
+      "meaningEn": "A person involved in a lawsuit",
+      "meaningBn": "মামলাকারী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Heretic",
+      "meaningEn": "One who acts against religion",
+      "meaningBn": "ধর্মদ্রোহী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Spendthrift",
+      "meaningEn": "One who spends money lavishly",
+      "meaningBn": "অপব্যয়ী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Egoist",
+      "meaningEn": "One who thinks only of himself",
+      "meaningBn": "আত্মকেন্দ্রিক",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Loquacious",
+      "meaningEn": "A very talkative person (adjective)",
+      "meaningBn": "বাচাল",
+      "category": "Denoting Persons",
+      "note": "Grammatically an adjective describing a talkative person."
+    },
+    {
+      "word": "Escapist",
+      "meaningEn": "One who escapes from reality",
+      "meaningBn": "পলায়নবাদী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Misoneist",
+      "meaningEn": "A hater of new things",
+      "meaningBn": "পরিবর্তনবিদ্বেষী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Samaritan",
+      "meaningEn": "One who helps the needy or strangers",
+      "meaningBn": "দয়ালু ব্যক্তি",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Turncoat",
+      "meaningEn": "One who changes sides",
+      "meaningBn": "দলত্যাগী",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Hypocrite",
+      "meaningEn": "One who pretends to be what he is not",
+      "meaningBn": "ভণ্ড",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Narcissist",
+      "meaningEn": "One who admires himself too much",
+      "meaningBn": "আত্মমুগ্ধ",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Orphan",
+      "meaningEn": "A child whose parents are dead",
+      "meaningBn": "অনাথ",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Widow",
+      "meaningEn": "A woman whose husband is dead",
+      "meaningBn": "বিধবা",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Widower",
+      "meaningEn": "A man whose wife is dead",
+      "meaningBn": "বিপত্নীক",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Martyr",
+      "meaningEn": "One who dies for a noble cause",
+      "meaningBn": "শহীদ",
+      "category": "Denoting Persons",
+      "fixed": true,
+      "note": "Fixed PDF OCR typo 'শতীয়' → শহীদ."
+    },
+    {
+      "word": "Fastidious",
+      "meaningEn": "One hard to please",
+      "meaningBn": "খুঁতখুঁতে",
+      "category": "Denoting Persons"
+    },
+    {
+      "word": "Suicide",
+      "meaningEn": "Murder of oneself",
+      "meaningBn": "আত্মহত্যা",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Homicide",
+      "meaningEn": "Murder of a human being",
+      "meaningBn": "নরহত্যা",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Patricide",
+      "meaningEn": "Murder of a father",
+      "meaningBn": "পিতৃহত্যা",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Matricide",
+      "meaningEn": "Murder of a mother",
+      "meaningBn": "মাতৃহত্যা",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Fratricide",
+      "meaningEn": "Murder of a brother",
+      "meaningBn": "ভ্রাতৃহত্যা",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Sororicide",
+      "meaningEn": "Murder of a sister",
+      "meaningBn": "ভগিনীহত্যা",
+      "category": "Killings and Death",
+      "fixed": true,
+      "note": "Book misspelled as 'Sorocide' → corrected to Sororicide."
+    },
+    {
+      "word": "Regicide",
+      "meaningEn": "Murder of a king",
+      "meaningBn": "রাজহত্যা",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Infanticide",
+      "meaningEn": "Murder of an infant",
+      "meaningBn": "শিশুহত্যা",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Mariticide",
+      "meaningEn": "Murder of a husband",
+      "meaningBn": "স্বামীহত্যা",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Uxoricide",
+      "meaningEn": "Murder of a wife",
+      "meaningBn": "পত্নীহত্যা",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Genocide",
+      "meaningEn": "Murder of a whole race",
+      "meaningBn": "গণহত্যা",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Post-mortem",
+      "meaningEn": "Examination of a dead body",
+      "meaningBn": "ময়নাতদন্ত",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Morgue",
+      "meaningEn": "A place where dead bodies are kept for identification",
+      "meaningBn": "লাশঘর",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Cemetery",
+      "meaningEn": "A place for burying dead bodies",
+      "meaningBn": "কবরস্থান",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Crematorium",
+      "meaningEn": "A place where dead bodies are burnt",
+      "meaningBn": "শ্মশান",
+      "category": "Killings and Death"
+    },
+    {
+      "word": "Autocracy",
+      "meaningEn": "Government by one person with absolute power",
+      "meaningBn": "একনায়কতন্ত্র",
+      "category": "Systems and Government"
+    },
+    {
+      "word": "Democracy",
+      "meaningEn": "Government by the people",
+      "meaningBn": "গণতন্ত্র",
+      "category": "Systems and Government"
+    },
+    {
+      "word": "Bureaucracy",
+      "meaningEn": "Government by state officials",
+      "meaningBn": "আমলাতন্ত্র",
+      "category": "Systems and Government"
+    },
+    {
+      "word": "Plutocracy",
+      "meaningEn": "Government by the rich",
+      "meaningBn": "ধনতন্ত্র",
+      "category": "Systems and Government"
+    },
+    {
+      "word": "Oligarchy",
+      "meaningEn": "Government by a few powerful people",
+      "meaningBn": "কতিপয়তন্ত্র",
+      "category": "Systems and Government"
+    },
+    {
+      "word": "Aristocracy",
+      "meaningEn": "Government by the nobility or high class",
+      "meaningBn": "অভিজাততন্ত্র",
+      "category": "Systems and Government"
+    },
+    {
+      "word": "Theocracy",
+      "meaningEn": "Government by religious laws",
+      "meaningBn": "ধর্মতন্ত্র",
+      "category": "Systems and Government"
+    },
+    {
+      "word": "Anarchy",
+      "meaningEn": "Absence of government / lawlessness",
+      "meaningBn": "অরাজকতা",
+      "category": "Systems and Government"
+    },
+    {
+      "word": "Monarchy",
+      "meaningEn": "Government by a king or queen",
+      "meaningBn": "রাজতন্ত্র",
+      "category": "Systems and Government"
+    },
+    {
+      "word": "Autonomy",
+      "meaningEn": "The right of self-government",
+      "meaningBn": "স্বায়ত্তশাসন",
+      "category": "Systems and Government"
+    },
+    {
+      "word": "Hierocracy",
+      "meaningEn": "Government by priests",
+      "meaningBn": "যাজকতন্ত্র",
+      "category": "Systems and Government"
+    },
+    {
+      "word": "Treaty",
+      "meaningEn": "A formal agreement ending a war",
+      "meaningBn": "চুক্তি",
+      "category": "Systems and Government",
+      "note": "Legal/diplomatic term grouped here by the book."
+    },
+    {
+      "word": "Abrogate",
+      "meaningEn": "To abolish a law or custom",
+      "meaningBn": "রদ করা",
+      "category": "Systems and Government",
+      "note": "Verb grouped here by the book."
+    },
+    {
+      "word": "Aviary",
+      "meaningEn": "A place where birds are kept",
+      "meaningBn": "পক্ষিশালা",
+      "category": "Places"
+    },
+    {
+      "word": "Apiary",
+      "meaningEn": "A place where bees are kept",
+      "meaningBn": "মৌ-খামার",
+      "category": "Places"
+    },
+    {
+      "word": "Aquarium",
+      "meaningEn": "A place where fish are kept",
+      "meaningBn": "মীনশালা",
+      "category": "Places"
+    },
+    {
+      "word": "Arsenal",
+      "meaningEn": "A place where weapons are kept",
+      "meaningBn": "অস্ত্রাগার",
+      "category": "Places"
+    },
+    {
+      "word": "Burrow",
+      "meaningEn": "A place where rabbits live",
+      "meaningBn": "গর্ত",
+      "category": "Places"
+    },
+    {
+      "word": "Sty",
+      "meaningEn": "A place where pigs are kept",
+      "meaningBn": "শূকরশালা",
+      "category": "Places"
+    },
+    {
+      "word": "Monastery",
+      "meaningEn": "A place where monks live",
+      "meaningBn": "মঠ",
+      "category": "Places"
+    },
+    {
+      "word": "Convent",
+      "meaningEn": "A place where nuns live",
+      "meaningBn": "সন্ন্যাসিনী মঠ",
+      "category": "Places"
+    },
+    {
+      "word": "Wardrobe",
+      "meaningEn": "A place where clothes are kept",
+      "meaningBn": "আলমারি",
+      "category": "Places"
+    },
+    {
+      "word": "Cloakroom",
+      "meaningEn": "A place for luggage at a station",
+      "meaningBn": "মালপত্র রাখার ঘর",
+      "category": "Places"
+    },
+    {
+      "word": "Archives",
+      "meaningEn": "A place where government records are kept",
+      "meaningBn": "মহাফেজখানা",
+      "category": "Places"
+    },
+    {
+      "word": "Asylum",
+      "meaningEn": "A place for mental patients",
+      "meaningBn": "মানসিক হাসপাতাল",
+      "category": "Places"
+    },
+    {
+      "word": "Tannery",
+      "meaningEn": "A place where leather is tanned",
+      "meaningBn": "চামড়ার কারখানা",
+      "category": "Places"
+    },
+    {
+      "word": "Orchard",
+      "meaningEn": "A place where fruit trees are grown",
+      "meaningBn": "ফলের বাগান",
+      "category": "Places"
+    },
+    {
+      "word": "Brewery",
+      "meaningEn": "A place where beer is made (wine = Winery)",
+      "meaningBn": "বিয়ার তৈরির কারখানা",
+      "category": "Places",
+      "fixed": true,
+      "note": "Book wrote 'where wine is made' — wine is made at a Winery; a Brewery makes beer."
+    },
+    {
+      "word": "Dormitory",
+      "meaningEn": "A residence for students",
+      "meaningBn": "ছাত্রাবাস",
+      "category": "Places"
+    },
+    {
+      "word": "Bakery",
+      "meaningEn": "A place where bread is made",
+      "meaningBn": "রুটি তৈরির কারখানা",
+      "category": "Places"
+    },
+    {
+      "word": "Laboratory",
+      "meaningEn": "A place for scientific experiments",
+      "meaningBn": "গবেষণাগার",
+      "category": "Places"
+    },
+    {
+      "word": "Magazine",
+      "meaningEn": "A place where ammunition is stored",
+      "meaningBn": "বারুদখানা",
+      "category": "Places"
+    },
+    {
+      "word": "Lair / Den",
+      "meaningEn": "A resting place of a wild animal",
+      "meaningBn": "পশুর ডেরা",
+      "category": "Places"
+    },
+    {
+      "word": "Museum",
+      "meaningEn": "A place where historical objects are kept",
+      "meaningBn": "জাদুঘর",
+      "category": "Places"
+    },
+    {
+      "word": "Orphanage",
+      "meaningEn": "A home for orphans",
+      "meaningBn": "এতিমখানা",
+      "category": "Places"
+    },
+    {
+      "word": "Pharmacy",
+      "meaningEn": "A place where medicines are sold",
+      "meaningBn": "ওষুধের দোকান",
+      "category": "Places"
+    },
+    {
+      "word": "Laundry",
+      "meaningEn": "A place where clothes are washed",
+      "meaningBn": "ধোপাখানা",
+      "category": "Places"
+    },
+    {
+      "word": "Dockyard",
+      "meaningEn": "A place where ships are repaired",
+      "meaningBn": "জাহাজ মেরামতির স্থান/কারখানা",
+      "category": "Places",
+      "fixed": true,
+      "note": "Book Bengali said 'জাহাজ তৈরির কারখানা' (shipbuilding = Shipyard)."
+    },
+    {
+      "word": "Hydrophobia",
+      "meaningEn": "Fear of water",
+      "meaningBn": "জলভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Pyrophobia",
+      "meaningEn": "Fear of fire",
+      "meaningBn": "অগ্নিভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Acrophobia",
+      "meaningEn": "Fear of heights",
+      "meaningBn": "উচ্চতাভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Claustrophobia",
+      "meaningEn": "Fear of closed spaces",
+      "meaningBn": "বদ্ধস্থানভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Xenophobia",
+      "meaningEn": "Fear of strangers or foreigners",
+      "meaningBn": "বিদেশিভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Nyctophobia",
+      "meaningEn": "Fear of darkness",
+      "meaningBn": "অন্ধকারভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Cynophobia",
+      "meaningEn": "Fear of dogs",
+      "meaningBn": "কুকুরভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Bibliophobia",
+      "meaningEn": "Fear of books",
+      "meaningBn": "বইভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Thanatophobia",
+      "meaningEn": "Fear of death",
+      "meaningBn": "মরণভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Ochlophobia",
+      "meaningEn": "Fear of crowds",
+      "meaningBn": "জনভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Gamophobia",
+      "meaningEn": "Fear of marriage",
+      "meaningBn": "বিবাহভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Kleptomania",
+      "meaningEn": "Mania for stealing",
+      "meaningBn": "চুরির নেশা",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Pyromania",
+      "meaningEn": "Mania for setting fire",
+      "meaningBn": "অগ্নিপ্রীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Logomania",
+      "meaningEn": "Mania for talking",
+      "meaningBn": "বাচালতা",
+      "category": "Phobias and Mania",
+      "note": "Also known as Verbomania."
+    },
+    {
+      "word": "Zoophobia",
+      "meaningEn": "Fear of animals",
+      "meaningBn": "পশুভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Gerascophobia",
+      "meaningEn": "Fear of old age / aging",
+      "meaningBn": "বার্ধক্যভীতি",
+      "category": "Phobias and Mania",
+      "fixed": true,
+      "note": "Book wrote 'Geraphobia'; standard term is Gerascophobia (or Gerontophobia)."
+    },
+    {
+      "word": "Ergophobia",
+      "meaningEn": "Fear of work",
+      "meaningBn": "কাজভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Venustraphobia",
+      "meaningEn": "Fear of beauty / beautiful women",
+      "meaningBn": "সৌন্দর্যভীতি",
+      "category": "Phobias and Mania"
+    },
+    {
+      "word": "Ecophobia",
+      "meaningEn": "Fear of home",
+      "meaningBn": "গৃহভীতি",
+      "category": "Phobias and Mania",
+      "note": "Also called Oikophobia."
+    },
+    {
+      "word": "Army",
+      "meaningEn": "A group of soldiers",
+      "meaningBn": "সেনাবাহিনী",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Fleet",
+      "meaningEn": "A group of ships",
+      "meaningBn": "নৌবহর",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Flock",
+      "meaningEn": "A group of birds or sheep",
+      "meaningBn": "ঝাঁক / পাল",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Herd",
+      "meaningEn": "A group of cattle",
+      "meaningBn": "গবাদি পশুর দল",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Pride",
+      "meaningEn": "A group of lions",
+      "meaningBn": "সিংহের দল",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Constellation",
+      "meaningEn": "A group of stars",
+      "meaningBn": "নক্ষত্রপুঞ্জ",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Band",
+      "meaningEn": "A group of musicians",
+      "meaningBn": "সংগীত দল",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Jury / Bench",
+      "meaningEn": "A group of judges",
+      "meaningBn": "বিচারকমণ্ডলী",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Crew",
+      "meaningEn": "A group of sailors",
+      "meaningBn": "নাবিক দল",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Bouquet",
+      "meaningEn": "A bunch of flowers",
+      "meaningBn": "ফুলের তোড়া",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Series",
+      "meaningEn": "A group of events in order",
+      "meaningBn": "ক্রমধারা",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Archipelago",
+      "meaningEn": "A group of islands",
+      "meaningBn": "দ্বীপপুঞ্জ",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Board",
+      "meaningEn": "A group of directors",
+      "meaningBn": "পরিচালক মণ্ডলী",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Audience",
+      "meaningEn": "A group of listeners",
+      "meaningBn": "শ্রোতামণ্ডলী",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Gang",
+      "meaningEn": "A group of robbers or thieves",
+      "meaningBn": "ডাকাত দল / চোরের দল",
+      "category": "Groups and Collections",
+      "fixed": true,
+      "note": "Book wrote 'thieves' in EN and 'ডাকাত দল' (robbers) in BN."
+    },
+    {
+      "word": "Anthology",
+      "meaningEn": "A collection of poems",
+      "meaningBn": "কবিতা সংকলন",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Library",
+      "meaningEn": "A collection of books",
+      "meaningBn": "গ্রন্থাগার",
+      "category": "Groups and Collections"
+    },
+    {
+      "word": "Numismatic collection",
+      "meaningEn": "A collection of coins",
+      "meaningBn": "মুদ্রা সংগ্রহ",
+      "category": "Groups and Collections",
+      "note": "Two-word phrase; the study itself is Numismatics."
+    },
+    {
+      "word": "Audible",
+      "meaningEn": "Something that can be heard",
+      "meaningBn": "শ্রুতিগোচর",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Inaudible",
+      "meaningEn": "Something that cannot be heard",
+      "meaningBn": "অশ্রুত",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Visible",
+      "meaningEn": "Something that can be seen",
+      "meaningBn": "দৃশ্যমান",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Invisible",
+      "meaningEn": "Something that cannot be seen",
+      "meaningBn": "অদৃশ্য",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Antiseptic",
+      "meaningEn": "Medicine that kills germs",
+      "meaningBn": "জীবাণুনাশক",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Agnostic",
+      "meaningEn": "One unsure about God's existence",
+      "meaningBn": "অজ্ঞেয়বাদী",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Pedestrian",
+      "meaningEn": "A person who travels on foot",
+      "meaningBn": "পথচারী",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Manuscript",
+      "meaningEn": "A book written by hand",
+      "meaningBn": "পাণ্ডুলিপি",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Spinster",
+      "meaningEn": "An unmarried woman",
+      "meaningBn": "কুমারী",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Parable",
+      "meaningEn": "A story with a moral",
+      "meaningBn": "নীতিকথা",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Catalogue",
+      "meaningEn": "List of books in a library",
+      "meaningBn": "তালিকা",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Extempore",
+      "meaningEn": "Speech without preparation",
+      "meaningBn": "উপস্থিত বক্তৃতা",
+      "category": "General Important Words",
+      "note": "Compare with Impromptu (MCQs)."
+    },
+    {
+      "word": "Omnivorous",
+      "meaningEn": "One who eats both plants and animal food",
+      "meaningBn": "সর্বভুক",
+      "category": "General Important Words",
+      "fixed": true,
+      "note": "Book wrote 'veg and non-veg' — refined to standard exam phrasing."
+    },
+    {
+      "word": "Flora",
+      "meaningEn": "Plants of a region",
+      "meaningBn": "উদ্ভিদকুল",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Fauna",
+      "meaningEn": "Animals of a region",
+      "meaningBn": "প্রাণিকুল",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Illegible",
+      "meaningEn": "Handwriting impossible to read",
+      "meaningBn": "অপাঠ্য",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Obsolete",
+      "meaningEn": "No longer in use",
+      "meaningBn": "অপ্রচলিত",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Immigrant",
+      "meaningEn": "One who comes into a foreign country to live permanently",
+      "meaningBn": "অভিবাসী",
+      "category": "General Important Words",
+      "fixed": true,
+      "note": "Major book fix! Book said 'One who lives abroad' (that is Expatriate). Immigrant comes IN; Emigrant goes OUT."
+    },
+    {
+      "word": "Emigrant",
+      "meaningEn": "One who leaves their country to live abroad",
+      "meaningBn": "দেশান্তরী",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Edible",
+      "meaningEn": "Fit to be eaten",
+      "meaningBn": "ভক্ষণযোগ্য",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Inedible",
+      "meaningEn": "Not fit to be eaten",
+      "meaningBn": "অখাদ্য",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Autobiography",
+      "meaningEn": "Life story written by self",
+      "meaningBn": "আত্মজীবনী",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Biography",
+      "meaningEn": "Life story written by another",
+      "meaningBn": "জীবনী",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Draw",
+      "meaningEn": "A game in which no one wins",
+      "meaningBn": "অমীমাংসিত খেলা",
+      "category": "General Important Words",
+      "fixed": true,
+      "note": "Book listed adjective 'Drawn'; standard noun form is 'Draw'."
+    },
+    {
+      "word": "Opaque",
+      "meaningEn": "Through which light cannot pass",
+      "meaningBn": "অস্বচ্ছ",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Transparent",
+      "meaningEn": "Through which light can pass",
+      "meaningBn": "স্বচ্ছ",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Decade",
+      "meaningEn": "A period of ten years",
+      "meaningBn": "দশক",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Century",
+      "meaningEn": "A period of hundred years",
+      "meaningBn": "শতাব্দী",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Millennium",
+      "meaningEn": "A period of thousand years",
+      "meaningBn": "সহস্রাব্দ",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Bilingual",
+      "meaningEn": "One who speaks two languages",
+      "meaningBn": "দ্বিভাষিক",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Amnesty",
+      "meaningEn": "An official pardon",
+      "meaningBn": "রাজক্ষমা",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Patriot",
+      "meaningEn": "A person who loves his country",
+      "meaningBn": "দেশপ্রেমিক",
+      "category": "General Important Words"
+    },
+    {
+      "word": "Honorary",
+      "meaningEn": "A position for which no salary is paid",
+      "meaningBn": "অবৈতনিক",
+      "category": "General Important Words",
+      "note": "Compare with Sinecure (high salary, little work)."
+    },
+    {
+      "word": "Infallible",
+      "meaningEn": "One who never makes a mistake",
+      "meaningBn": "Infallible: যে ব্যক্তি কখনো ভুল করে না বা যার দ্বারা ভুল হওয়া অসম্ভব",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Mercenary",
+      "meaningEn": "A person who works primarily for the sake of money",
+      "meaningBn": "Mercenary: যে মূলত টাকার বিনিময়ে কাজ করে বা ভাড়াটে",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Refined book definition; core meaning is motivated by money/hire."
+    },
+    {
+      "word": "Panacea",
+      "meaningEn": "A remedy for all diseases",
+      "meaningBn": "Panacea: সব রোগ বা সমস্যার মহৌষধ",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Ascetic",
+      "meaningEn": "A person living in strict self-discipline for religious reasons (the life itself is Asceticism)",
+      "meaningBn": "Ascetic: ধর্মীয় কারণে কঠোর সংযমী ব্যক্তি (আর সেই জীবনযাপন হলো Asceticism)",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Book wrote 'A life led...' which strictly defines Asceticism."
+    },
+    {
+      "word": "Epicure",
+      "meaningEn": "One who is fond of refined food and drink",
+      "meaningBn": "Epicure: অতি উৎকৃষ্ট খাবার ও পানীয়ের রসিক ব্যক্তি",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Amateur",
+      "meaningEn": "A person who does something for pleasure and not as a profession",
+      "meaningBn": "Amateur: শৌখিন ব্যক্তি যিনি পেশা হিসেবে নয়, আনন্দের জন্য কাজ করেন (তিনি দক্ষও হতে পারেন)",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Removed book's claim that an amateur is 'অদক্ষ' (unskilled); fixed OCR 'Туго' → Tyro."
+    },
+    {
+      "word": "Incognito",
+      "meaningEn": "A person who travels under a false name",
+      "meaningBn": "Incognito: আসল পরিচয় গোপন করে ছদ্মনামে বা ছদ্মবেশে ভ্রমণকারী",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Invincible",
+      "meaningEn": "That which cannot be conquered or defeated",
+      "meaningBn": "Invincible: যাকে পরাজিত করা অসম্ভব (অপরাজেয়)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Incorrigible",
+      "meaningEn": "A person who is beyond correction or reform",
+      "meaningBn": "Incorrigible: যার খারাপ স্বভাব সংশোধন করা যায় না (অসংশোধনীয়)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Indispensable",
+      "meaningEn": "That which cannot be done without",
+      "meaningBn": "Indispensable: যা কোনো কাজের জন্য অত্যাবশ্যক বা অপরিহার্য",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Inevitable",
+      "meaningEn": "That which is bound to happen and cannot be avoided",
+      "meaningBn": "Inevitable: যা ঘটবেই এবং এড়ানো যায় না (অনিবার্য)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Unintelligible",
+      "meaningEn": "A writing or speech that is impossible to understand",
+      "meaningBn": "Unintelligible: অস্পষ্টতা বা জটিলতার কারণে যা বোঝা যায় না (দুর্বোধ্য)",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Book wrote 'difficult'; strictly Unintelligible means impossible to understand."
+    },
+    {
+      "word": "Irrevocable",
+      "meaningEn": "That which cannot be changed or called back",
+      "meaningBn": "Irrevocable: যা একবার স্থির হলে আর বদলানো বা ফিরিয়ে নেওয়া যায় না",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Posthumous",
+      "meaningEn": "An award or book published after the death of its author",
+      "meaningBn": "Posthumous: লেখকের বা প্রাপকের মৃত্যুর পর প্রকাশিত বই বা প্রদত্ত পুরস্কার (মরণোত্তর)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Sinecure",
+      "meaningEn": "A position for which high salary is paid but little work is required",
+      "meaningBn": "Sinecure: এমন চাকরি যেখানে কাজ খুব কম কিন্তু বেতন বেশি",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Inimitable",
+      "meaningEn": "That which cannot be imitated",
+      "meaningBn": "Inimitable: যা এতই অনন্য যে অন্য কেউ নকল করতে পারে না",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Insatiable",
+      "meaningEn": "A desire that cannot be satisfied",
+      "meaningBn": "Insatiable: এমন লালসা বা ইচ্ছা যা কোনো কিছুতেই মেটে না",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Gullible",
+      "meaningEn": "A person who is easily cheated or deceived",
+      "meaningBn": "Gullible: অতি সহজ-সরল মানুষ যাকে সহজেই ঠকানো যায়",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Effeminate",
+      "meaningEn": "A man who is womanish in his habits",
+      "meaningBn": "Effeminate: পুরুষ হয়েও যার আচরণ মেয়েলি (আধুনিক কথ্য ইংরেজিতে এটি কিছুটা নেতিবাচক, তবে পরীক্ষায় আসে)",
+      "category": "High-Yield 50 MCQs",
+      "note": "Dated/pejorative in modern speech; retained for exam prep."
+    },
+    {
+      "word": "Polyandry",
+      "meaningEn": "The practice of having more than one husband at a time",
+      "meaningBn": "Polyandry: একজন মহিলার একাধিক স্বামী থাকার প্রথা",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Celibacy",
+      "meaningEn": "The state of remaining unmarried (especially for religious reasons)",
+      "meaningBn": "Celibacy: ধর্মীয় বা আধ্যাত্মিক কারণে অবিবাহিত থাকার ব্রত (কৌমার্য)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Ambiguous",
+      "meaningEn": "Something that has more than one possible meaning",
+      "meaningBn": "Ambiguous: যার একাধিক অর্থ হয় (দ্ব্যর্থবোধক)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Anonymous",
+      "meaningEn": "A letter or document that does not bear the name of the writer",
+      "meaningBn": "Anonymous: যার লেখকের নাম জানা নেই (অজ্ঞাতনামা)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Portable",
+      "meaningEn": "That which can be easily carried from one place to another",
+      "meaningBn": "Portable: সহজে বহনযোগ্য",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Potable",
+      "meaningEn": "Water or liquid that is fit for drinking",
+      "meaningBn": "Potable: পান করার উপযুক্ত নিরাপদ জল বা পানীয়",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Malleable",
+      "meaningEn": "A metal that can be beaten into thin sheets",
+      "meaningBn": "Malleable: যে ধাতু পিটিয়ে পাতলা পাত করা যায় (ঘাতসহ)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Fragile",
+      "meaningEn": "Something that is easily broken or damaged",
+      "meaningBn": "Fragile: যা সহজেই ভেঙে বা নষ্ট হয়ে যায় (ভঙ্গুর)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Gregarious",
+      "meaningEn": "Animals or people that live in groups or flocks",
+      "meaningBn": "Gregarious: যে প্রাণী বা মানুষ দলবদ্ধভাবে থাকতে পছন্দ করে (যূথচারী)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Unanimous",
+      "meaningEn": "A decision on which all members are in complete agreement",
+      "meaningBn": "Unanimous: সর্বসম্মত সিদ্ধান্ত",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Lexicographer",
+      "meaningEn": "A person who compiles a dictionary",
+      "meaningBn": "Lexicographer: অভিধান সংকলক",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Chauffeur",
+      "meaningEn": "A person employed to drive a private motor car",
+      "meaningBn": "Chauffeur: ব্যক্তিগত গাড়ির নিযুক্ত চালক",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Ambivalent",
+      "meaningEn": "Having mixed or contradictory feelings about something",
+      "meaningBn": "Ambivalent: একই বিষয়ে পরস্পরবিরোধী বা মিশ্র অনুভূতি থাকা (দ্বিধাগ্রস্ত)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Centenary",
+      "meaningEn": "The hundredth anniversary of an event",
+      "meaningBn": "Centenary: শতবার্ষিকী (১০০ বছর পূর্তি)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Biennial",
+      "meaningEn": "An event that happens every two years",
+      "meaningBn": "Biennial: দ্বিবার্ষিক (প্রতি দুই বছর অন্তর ঘটে)",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Perennial",
+      "meaningEn": "Plants or situations that last for a very long time or forever",
+      "meaningBn": "Perennial: চিরস্থায়ী বা বহুবর্ষজীবী",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Vulnerable",
+      "meaningEn": "That which can be easily hurt, attacked or influenced",
+      "meaningBn": "Vulnerable: অরক্ষিত বা যাকে সহজেই আঘাত করা যায়",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Utopia",
+      "meaningEn": "An imaginary place or state where everything is perfect",
+      "meaningBn": "Utopia: কাল্পনিক আদর্শ স্থান যেখানে সবকিছু নিখুঁত",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Book misspelled 'Distopia' twice → corrected to Dystopia."
+    },
+    {
+      "word": "Infirmary",
+      "meaningEn": "A small room for sick or injured people in a school or factory",
+      "meaningBn": "Infirmary: স্কুল বা কারখানার ছোট চিকিৎসাকক্ষ",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Epitaph",
+      "meaningEn": "Words inscribed on a tomb",
+      "meaningBn": "Epitaph: কবরের স্মৃতিফলকে লেখা সমাধিলিপি",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Epilogue",
+      "meaningEn": "A short speech at the end of a play or book",
+      "meaningBn": "Epilogue: নাটক বা বইয়ের শেষে উপসংহারমূলক বক্তব্য",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Prologue",
+      "meaningEn": "An introduction or speech at the beginning of a play",
+      "meaningBn": "Prologue: নাটকের প্রারম্ভিক ভাষণ বা ভূমিকা",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Corrected book Bengali for Index from 'সূচিপত্র' (Table of Contents) → বিষয়-নির্ঘণ্ট/নির্দেশিকা."
+    },
+    {
+      "word": "Cacophony",
+      "meaningEn": "A harsh and unpleasant mixture of sounds",
+      "meaningBn": "Cacophony: কর্কশ ও অপ্রীতিকর শব্দের মিশ্রণ",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Euphony",
+      "meaningEn": "A pleasant, sweet sound or music",
+      "meaningBn": "Euphony: শ্রুতিমধুর বা আরামদায়ক শব্দ",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Philistine",
+      "meaningEn": "A person who is indifferent to art and literature",
+      "meaningBn": "Philistine: শিল্প-সাহিত্যের প্রতি উদাসীন ব্যক্তি",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Chauvinist",
+      "meaningEn": "A person who is blindly devoted to an idea or his country",
+      "meaningBn": "Chauvinist: উগ্র জাতীয়তাবাদী বা অন্ধবিশ্বাসী ব্যক্তি",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Fatalist",
+      "meaningEn": "One who believes that everything is pre-destined by fate",
+      "meaningBn": "Fatalist: অদৃষ্টবাদী—যে বিশ্বাস করে সবকিছুই ভাগ্যের ওপর নির্ভরশীল",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Truant",
+      "meaningEn": "A student who stays away from school without permission",
+      "meaningBn": "Truant: অনুমতি ছাড়াই স্কুল থেকে পালানো ছাত্র",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Elocution",
+      "meaningEn": "The art of clear, expressive speaking (persuasive speaking is Rhetoric)",
+      "meaningBn": "Elocution: স্পষ্ট ও আকর্ষণীয়ভাবে কথা বলার বাগ্মিতা",
+      "category": "High-Yield 50 MCQs",
+      "note": "Book said 'persuasive speaking', which strictly defines Rhetoric."
+    },
+    {
+      "word": "Impromptu",
+      "meaningEn": "A speech or performance done without any previous preparation",
+      "meaningBn": "Impromptu: পূর্বপ্রস্তুতি ছাড়াই দেওয়া বক্তৃতা বা পরিবেশনা",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "word": "Convalescent",
+      "meaningEn": "One who is recovering from an illness",
+      "meaningBn": "Convalescent: অসুস্থতার পর যে ধীরে ধীরে সুস্থ হয়ে উঠছে",
+      "category": "High-Yield 50 MCQs"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "ows_q1",
+      "prompt": "One who never makes a mistake:",
+      "options": [
+        "Infallible",
+        "Optimist",
+        "Efficient",
+        "Polyglot"
+      ],
+      "answer": "Infallible",
+      "explainBn": "Infallible: যে ব্যক্তি কখনো ভুল করে না বা যার দ্বারা ভুল হওয়া অসম্ভব। Optimist = আশাবাদী, Efficient = দক্ষ, Polyglot = বহুভাষী।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q2",
+      "prompt": "A person who works primarily for the sake of money:",
+      "options": [
+        "Amateur",
+        "Mercenary",
+        "Altruist",
+        "Ascetic"
+      ],
+      "answer": "Mercenary",
+      "explainBn": "Mercenary: যে মূলত টাকার বিনিময়ে কাজ করে বা ভাড়াটে। Amateur = শৌখিন, Altruist = পরোপকারী, Ascetic = কঠোর সংযমী।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Refined book definition; core meaning is motivated by money/hire."
+    },
+    {
+      "id": "ows_q3",
+      "prompt": "A remedy for all diseases:",
+      "options": [
+        "Antidote",
+        "Panacea",
+        "Antibiotic",
+        "Medicine"
+      ],
+      "answer": "Panacea",
+      "explainBn": "Panacea: সব রোগ বা সমস্যার মহৌষধ। Antidote = বিষের প্রতিষেধক, Antibiotic = ব্যাকটেরিয়ারোধী ওষুধ, Medicine = সাধারণ ওষুধ।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q4",
+      "prompt": "A person living in strict self-discipline for religious reasons (the life itself is Asceticism):",
+      "options": [
+        "Hedonist",
+        "Epicure",
+        "Ascetic",
+        "Sceptic"
+      ],
+      "answer": "Ascetic",
+      "explainBn": "Ascetic: ধর্মীয় কারণে কঠোর সংযমী ব্যক্তি (আর সেই জীবনযাপন হলো Asceticism)। Hedonist = ভোগবাদী, Epicure = সুখাদ্য রসিক, Sceptic = সংশয়বাদী।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Book wrote 'A life led...' which strictly defines Asceticism."
+    },
+    {
+      "id": "ows_q5",
+      "prompt": "One who is fond of refined food and drink:",
+      "options": [
+        "Glutton",
+        "Epicure",
+        "Cannibal",
+        "Stoic"
+      ],
+      "answer": "Epicure",
+      "explainBn": "Epicure: অতি উৎকৃষ্ট খাবার ও পানীয়ের রসিক ব্যক্তি। Glutton = পেটুক, Cannibal = নরখাদক, Stoic = নির্বিকার।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q6",
+      "prompt": "A person who does something for pleasure and not as a profession:",
+      "options": [
+        "Professional",
+        "Amateur",
+        "Veteran",
+        "Tyro"
+      ],
+      "answer": "Amateur",
+      "explainBn": "Amateur: শৌখিন ব্যক্তি যিনি পেশা হিসেবে নয়, আনন্দের জন্য কাজ করেন (তিনি দক্ষও হতে পারেন)। Tyro = শিক্ষানবিস, Veteran = অভিজ্ঞ।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Removed book's claim that an amateur is 'অদক্ষ' (unskilled); fixed OCR 'Туго' → Tyro."
+    },
+    {
+      "id": "ows_q7",
+      "prompt": "A person who travels under a false name:",
+      "options": [
+        "Anonymous",
+        "Incognito",
+        "Pseudonym",
+        "Impostor"
+      ],
+      "answer": "Incognito",
+      "explainBn": "Incognito: আসল পরিচয় গোপন করে ছদ্মনামে বা ছদ্মবেশে ভ্রমণকারী। Anonymous = অজ্ঞাতনামা, Pseudonym = লেখকের ছদ্মনাম, Impostor = ভণ্ড।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q8",
+      "prompt": "That which cannot be conquered or defeated:",
+      "options": [
+        "Invincible",
+        "Inevitable",
+        "Invisible",
+        "Inaudible"
+      ],
+      "answer": "Invincible",
+      "explainBn": "Invincible: যাকে পরাজিত করা অসম্ভব (অপরাজেয়)। Inevitable = অনিবার্য, Invisible = অদৃশ্য, Inaudible = অশ্রুত।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q9",
+      "prompt": "A person who is beyond correction or reform:",
+      "options": [
+        "Incorrigible",
+        "Intelligible",
+        "Incredible",
+        "Inimitable"
+      ],
+      "answer": "Incorrigible",
+      "explainBn": "Incorrigible: যার খারাপ স্বভাব সংশোধন করা যায় না (অসংশোধনীয়)। Intelligible = বোধগম্য, Incredible = অবিশ্বাস্য, Inimitable = অতুলনীয়।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q10",
+      "prompt": "That which cannot be done without:",
+      "options": [
+        "Irrelevant",
+        "Indispensable",
+        "Impracticable",
+        "Impossible"
+      ],
+      "answer": "Indispensable",
+      "explainBn": "Indispensable: যা কোনো কাজের জন্য অত্যাবশ্যক বা অপরিহার্য। Irrelevant = অপ্রাসঙ্গিক, Impracticable = অবাস্তব।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q11",
+      "prompt": "That which is bound to happen and cannot be avoided:",
+      "options": [
+        "Inevitable",
+        "Incredible",
+        "Insolvent",
+        "Inedible"
+      ],
+      "answer": "Inevitable",
+      "explainBn": "Inevitable: যা ঘটবেই এবং এড়ানো যায় না (অনিবার্য)। Insolvent = দেউলিয়া, Inedible = অখাদ্য।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q12",
+      "prompt": "A writing or speech that is impossible to understand:",
+      "options": [
+        "Intelligible",
+        "Unintelligible",
+        "Illegible",
+        "Audible"
+      ],
+      "answer": "Unintelligible",
+      "explainBn": "Unintelligible: অস্পষ্টতা বা জটিলতার কারণে যা বোঝা যায় না (দুর্বোধ্য)। Illegible = অপাঠ্য হাতের লেখা, Intelligible = বোধগম্য।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Book wrote 'difficult'; strictly Unintelligible means impossible to understand."
+    },
+    {
+      "id": "ows_q13",
+      "prompt": "That which cannot be changed or called back:",
+      "options": [
+        "Irrevocable",
+        "Irritating",
+        "Irrelevant",
+        "Incredible"
+      ],
+      "answer": "Irrevocable",
+      "explainBn": "Irrevocable: যা একবার স্থির হলে আর বদলানো বা ফিরিয়ে নেওয়া যায় না।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q14",
+      "prompt": "An award or book published after the death of its author:",
+      "options": [
+        "Post-mortem",
+        "Posthumous",
+        "Post-script",
+        "Post-dated"
+      ],
+      "answer": "Posthumous",
+      "explainBn": "Posthumous: লেখকের বা প্রাপকের মৃত্যুর পর প্রকাশিত বই বা প্রদত্ত পুরস্কার (মরণোত্তর)। Post-mortem = ময়নাতদন্ত, Post-script = পুনশ্চ।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q15",
+      "prompt": "A position for which high salary is paid but little work is required:",
+      "options": [
+        "Honorary",
+        "Sinecure",
+        "Mercenary",
+        "Voluntary"
+      ],
+      "answer": "Sinecure",
+      "explainBn": "Sinecure: এমন চাকরি যেখানে কাজ খুব কম কিন্তু বেতন বেশি। Honorary = অবৈতনিক (বেতন নেই)।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q16",
+      "prompt": "That which cannot be imitated:",
+      "options": [
+        "Inimitable",
+        "Infallible",
+        "Inevitable",
+        "Insolvent"
+      ],
+      "answer": "Inimitable",
+      "explainBn": "Inimitable: যা এতই অনন্য যে অন্য কেউ নকল করতে পারে না।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q17",
+      "prompt": "A desire that cannot be satisfied:",
+      "options": [
+        "Insatiable",
+        "Incredible",
+        "Inevitable",
+        "Intelligible"
+      ],
+      "answer": "Insatiable",
+      "explainBn": "Insatiable: এমন লালসা বা ইচ্ছা যা কোনো কিছুতেই মেটে না।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q18",
+      "prompt": "A person who is easily cheated or deceived:",
+      "options": [
+        "Credulous",
+        "Gullible",
+        "Sceptic",
+        "Egoist"
+      ],
+      "answer": "Gullible",
+      "explainBn": "Gullible: অতি সহজ-সরল মানুষ যাকে সহজেই ঠকানো যায়। Credulous = সহজে সব বিশ্বাস করে এমন ব্যক্তি।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q19",
+      "prompt": "A man who is womanish in his habits:",
+      "options": [
+        "Effeminate",
+        "Feminist",
+        "Philogynist",
+        "Bachelor"
+      ],
+      "answer": "Effeminate",
+      "explainBn": "Effeminate: পুরুষ হয়েও যার আচরণ মেয়েলি (আধুনিক কথ্য ইংরেজিতে এটি কিছুটা নেতিবাচক, তবে পরীক্ষায় আসে)।",
+      "category": "High-Yield 50 MCQs",
+      "note": "Dated/pejorative in modern speech; retained for exam prep."
+    },
+    {
+      "id": "ows_q20",
+      "prompt": "The practice of having more than one husband at a time:",
+      "options": [
+        "Polygamy",
+        "Polyandry",
+        "Bigamy",
+        "Celibacy"
+      ],
+      "answer": "Polyandry",
+      "explainBn": "Polyandry: একজন মহিলার একাধিক স্বামী থাকার প্রথা। Polygamy = একাধিক স্বামী বা স্ত্রী থাকার সাধারণ প্রথা, Bigamy = দুটি বিয়ের অপরাধ।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q21",
+      "prompt": "The state of remaining unmarried (especially for religious reasons):",
+      "options": [
+        "Bachelorhood",
+        "Celibacy",
+        "Spinsterhood",
+        "Monogamy"
+      ],
+      "answer": "Celibacy",
+      "explainBn": "Celibacy: ধর্মীয় বা আধ্যাত্মিক কারণে অবিবাহিত থাকার ব্রত (কৌমার্য)। Monogamy = একজন জীবনসঙ্গী।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q22",
+      "prompt": "Something that has more than one possible meaning:",
+      "options": [
+        "Ambiguous",
+        "Clear",
+        "Lucid",
+        "Explicit"
+      ],
+      "answer": "Ambiguous",
+      "explainBn": "Ambiguous: যার একাধিক অর্থ হয় (দ্ব্যর্থবোধক)। Lucid = প্রাঞ্জল, Explicit = স্পষ্টভাবে বলা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q23",
+      "prompt": "A letter or document that does not bear the name of the writer:",
+      "options": [
+        "Synonymous",
+        "Anonymous",
+        "Pseudonymous",
+        "Incognito"
+      ],
+      "answer": "Anonymous",
+      "explainBn": "Anonymous: যার লেখকের নাম জানা নেই (অজ্ঞাতনামা)। Pseudonymous = ছদ্মনামে লেখা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q24",
+      "prompt": "That which can be easily carried from one place to another:",
+      "options": [
+        "Potable",
+        "Portable",
+        "Edible",
+        "Visible"
+      ],
+      "answer": "Portable",
+      "explainBn": "Portable: সহজে বহনযোগ্য। Potable = পানের যোগ্য জল/পানীয়।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q25",
+      "prompt": "Water or liquid that is fit for drinking:",
+      "options": [
+        "Portable",
+        "Potable",
+        "Edible",
+        "Sterile"
+      ],
+      "answer": "Potable",
+      "explainBn": "Potable: পান করার উপযুক্ত নিরাপদ জল বা পানীয়। Sterile = জীবাণুমুক্ত বা বন্ধ্যা।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q26",
+      "prompt": "A metal that can be beaten into thin sheets:",
+      "options": [
+        "Brittle",
+        "Malleable",
+        "Fragile",
+        "Hard"
+      ],
+      "answer": "Malleable",
+      "explainBn": "Malleable: যে ধাতু পিটিয়ে পাতলা পাত করা যায় (ঘাতসহ)। Brittle / Fragile = ভঙ্গুর।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q27",
+      "prompt": "Something that is easily broken or damaged:",
+      "options": [
+        "Tough",
+        "Fragile",
+        "Flexible",
+        "Malleable"
+      ],
+      "answer": "Fragile",
+      "explainBn": "Fragile: যা সহজেই ভেঙে বা নষ্ট হয়ে যায় (ভঙ্গুর)। Flexible = নমনীয়।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q28",
+      "prompt": "Animals or people that live in groups or flocks:",
+      "options": [
+        "Solitary",
+        "Gregarious",
+        "Social",
+        "Recluse"
+      ],
+      "answer": "Gregarious",
+      "explainBn": "Gregarious: যে প্রাণী বা মানুষ দলবদ্ধভাবে থাকতে পছন্দ করে (যূথচারী)। Recluse = নিভৃতচারী।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q29",
+      "prompt": "A decision on which all members are in complete agreement:",
+      "options": [
+        "Unanimous",
+        "Anonymous",
+        "Ambiguous",
+        "Divided"
+      ],
+      "answer": "Unanimous",
+      "explainBn": "Unanimous: সর্বসম্মত সিদ্ধান্ত।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q30",
+      "prompt": "A person who compiles a dictionary:",
+      "options": [
+        "Cartographer",
+        "Lexicographer",
+        "Calligrapher",
+        "Bibliophile"
+      ],
+      "answer": "Lexicographer",
+      "explainBn": "Lexicographer: অভিধান সংকলক। Cartographer = মানচিত্রকর, Calligrapher = লিপিশিল্পী।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q31",
+      "prompt": "A person employed to drive a private motor car:",
+      "options": [
+        "Pilot",
+        "Chauffeur",
+        "Captain",
+        "Jockey"
+      ],
+      "answer": "Chauffeur",
+      "explainBn": "Chauffeur: ব্যক্তিগত গাড়ির নিযুক্ত চালক। Jockey = ঘোড়দৌড়ের পেশাদার সওয়ার।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q32",
+      "prompt": "Having mixed or contradictory feelings about something:",
+      "options": [
+        "Ambivalent",
+        "Certain",
+        "Indifferent",
+        "Excited"
+      ],
+      "answer": "Ambivalent",
+      "explainBn": "Ambivalent: একই বিষয়ে পরস্পরবিরোধী বা মিশ্র অনুভূতি থাকা (দ্বিধাগ্রস্ত)।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q33",
+      "prompt": "The hundredth anniversary of an event:",
+      "options": [
+        "Decade",
+        "Centenary",
+        "Millennium",
+        "Jubilee"
+      ],
+      "answer": "Centenary",
+      "explainBn": "Centenary: শতবার্ষিকী (১০০ বছর পূর্তি)। Decade = ১০ বছর, Millennium = ১০০০ বছর।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q34",
+      "prompt": "An event that happens every two years:",
+      "options": [
+        "Annual",
+        "Biennial",
+        "Perennial",
+        "Triennial"
+      ],
+      "answer": "Biennial",
+      "explainBn": "Biennial: দ্বিবার্ষিক (প্রতি দুই বছর অন্তর ঘটে)। Triennial = প্রতি তিন বছর অন্তর।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q35",
+      "prompt": "Plants or situations that last for a very long time or forever:",
+      "options": [
+        "Ephemeral",
+        "Perennial",
+        "Annual",
+        "Seasonal"
+      ],
+      "answer": "Perennial",
+      "explainBn": "Perennial: চিরস্থায়ী বা বহুবর্ষজীবী। Ephemeral = ক্ষণস্থায়ী।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q36",
+      "prompt": "That which can be easily hurt, attacked or influenced:",
+      "options": [
+        "Invincible",
+        "Vulnerable",
+        "Capable",
+        "Reliable"
+      ],
+      "answer": "Vulnerable",
+      "explainBn": "Vulnerable: অরক্ষিত বা যাকে সহজেই আঘাত করা যায়।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q37",
+      "prompt": "An imaginary place or state where everything is perfect:",
+      "options": [
+        "Dystopia",
+        "Utopia",
+        "Heaven",
+        "Paradise"
+      ],
+      "answer": "Utopia",
+      "explainBn": "Utopia: কাল্পনিক আদর্শ স্থান যেখানে সবকিছু নিখুঁত। Dystopia = ভয়াবহ কাল্পনিক জায়গা।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Book misspelled 'Distopia' twice → corrected to Dystopia."
+    },
+    {
+      "id": "ows_q38",
+      "prompt": "A small room for sick or injured people in a school or factory:",
+      "options": [
+        "Ward",
+        "Infirmary",
+        "Asylum",
+        "Clinic"
+      ],
+      "answer": "Infirmary",
+      "explainBn": "Infirmary: স্কুল বা কারখানার ছোট চিকিৎসাকক্ষ।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q39",
+      "prompt": "Words inscribed on a tomb:",
+      "options": [
+        "Epitaph",
+        "Epilogue",
+        "Epitome",
+        "Epic"
+      ],
+      "answer": "Epitaph",
+      "explainBn": "Epitaph: কবরের স্মৃতিফলকে লেখা সমাধিলিপি। Epitome = আদর্শ উদাহরণ।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q40",
+      "prompt": "A short speech at the end of a play or book:",
+      "options": [
+        "Prologue",
+        "Epilogue",
+        "Preface",
+        "Appendix"
+      ],
+      "answer": "Epilogue",
+      "explainBn": "Epilogue: নাটক বা বইয়ের শেষে উপসংহারমূলক বক্তব্য। Appendix = পরিশিষ্ট।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q41",
+      "prompt": "An introduction or speech at the beginning of a play:",
+      "options": [
+        "Epilogue",
+        "Prologue",
+        "Index",
+        "Glossary"
+      ],
+      "answer": "Prologue",
+      "explainBn": "Prologue: নাটকের প্রারম্ভিক ভাষণ বা ভূমিকা। Index = বিষয়-নির্ঘণ্ট / নির্দেশিকা, Glossary = শব্দকোষ।",
+      "category": "High-Yield 50 MCQs",
+      "fixed": true,
+      "note": "Corrected book Bengali for Index from 'সূচিপত্র' (Table of Contents) → বিষয়-নির্ঘণ্ট/নির্দেশিকা."
+    },
+    {
+      "id": "ows_q42",
+      "prompt": "A harsh and unpleasant mixture of sounds:",
+      "options": [
+        "Symphony",
+        "Cacophony",
+        "Melody",
+        "Harmony"
+      ],
+      "answer": "Cacophony",
+      "explainBn": "Cacophony: কর্কশ ও অপ্রীতিকর শব্দের মিশ্রণ। Symphony = সুরেলা ঐকতান।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q43",
+      "prompt": "A pleasant, sweet sound or music:",
+      "options": [
+        "Euphony",
+        "Cacophony",
+        "Noise",
+        "Racket"
+      ],
+      "answer": "Euphony",
+      "explainBn": "Euphony: শ্রুতিমধুর বা আরামদায়ক শব্দ। Racket = প্রচণ্ড কোলাহল।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q44",
+      "prompt": "A person who is indifferent to art and literature:",
+      "options": [
+        "Connoisseur",
+        "Philistine",
+        "Artist",
+        "Critic"
+      ],
+      "answer": "Philistine",
+      "explainBn": "Philistine: শিল্প-সাহিত্যের প্রতি উদাসীন ব্যক্তি। Connoisseur = শিল্পকলার সমঝদার।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q45",
+      "prompt": "A person who is blindly devoted to an idea or his country:",
+      "options": [
+        "Patriot",
+        "Chauvinist",
+        "Traitor",
+        "Diplomat"
+      ],
+      "answer": "Chauvinist",
+      "explainBn": "Chauvinist: উগ্র জাতীয়তাবাদী বা অন্ধবিশ্বাসী ব্যক্তি। Patriot = দেশপ্রেমিক, Diplomat = কূটনীতিক।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q46",
+      "prompt": "One who believes that everything is pre-destined by fate:",
+      "options": [
+        "Fatalist",
+        "Atheist",
+        "Theist",
+        "Sceptic"
+      ],
+      "answer": "Fatalist",
+      "explainBn": "Fatalist: অদৃষ্টবাদী—যে বিশ্বাস করে সবকিছুই ভাগ্যের ওপর নির্ভরশীল।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q47",
+      "prompt": "A student who stays away from school without permission:",
+      "options": [
+        "Truant",
+        "Genius",
+        "Scholar",
+        "Regular"
+      ],
+      "answer": "Truant",
+      "explainBn": "Truant: অনুমতি ছাড়াই স্কুল থেকে পালানো ছাত্র।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q48",
+      "prompt": "The art of clear, expressive speaking (persuasive speaking is Rhetoric):",
+      "options": [
+        "Elocution",
+        "Poetry",
+        "Reading",
+        "Writing"
+      ],
+      "answer": "Elocution",
+      "explainBn": "Elocution: স্পষ্ট ও আকর্ষণীয়ভাবে কথা বলার বাগ্মিতা। (যুক্তিপূর্ণ প্ররোচনামূলক বক্তৃতার শিল্প হলো Rhetoric।)",
+      "category": "High-Yield 50 MCQs",
+      "note": "Book said 'persuasive speaking', which strictly defines Rhetoric."
+    },
+    {
+      "id": "ows_q49",
+      "prompt": "A speech or performance done without any previous preparation:",
+      "options": [
+        "Rehearsed",
+        "Impromptu",
+        "Scripted",
+        "Planned"
+      ],
+      "answer": "Impromptu",
+      "explainBn": "Impromptu: পূর্বপ্রস্তুতি ছাড়াই দেওয়া বক্তৃতা বা পরিবেশনা। Extempore-এর কাছাকাছি।",
+      "category": "High-Yield 50 MCQs"
+    },
+    {
+      "id": "ows_q50",
+      "prompt": "One who is recovering from an illness:",
+      "options": [
+        "Veteran",
+        "Convalescent",
+        "Athlete",
+        "Patient"
+      ],
+      "answer": "Convalescent",
+      "explainBn": "Convalescent: অসুস্থতার পর যে ধীরে ধীরে সুস্থ হয়ে উঠছে।",
+      "category": "High-Yield 50 MCQs"
+    }
+  ]
+}

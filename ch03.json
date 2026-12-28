@@ -1,0 +1,287 @@
+{
+  "chapter": 3,
+  "title": "Footprints and the Graveyard",
+  "titleBn": "পদচিহ্ন ও গোরস্থান",
+  "episodes": [
+    {
+      "id": "mp_c3_e1",
+      "chapter": 3,
+      "num": 5,
+      "title": "Sandesh, Sunlight & Sundarbabu",
+      "titleBn": "সন্দেশ, রোদ আর সুন্দরবাবু",
+      "xp": 30,
+      "paragraphs": [
+        {
+          "bn": "চারিধারে পাহাড়ের ঢেউ-খেলানো প্রাচীর, মাঠে জলের আলপনা আঁকতে আঁকতে নদীর রূপালী খেলা। সারাদিন আলিনগরে ঘুরেও কিছু মিলল না। বৈকালে নদীর ধারে সুন্দরবাবু বিদ্রোহ করলেন—'হুম্! আমি বাবা আর এক পা নড়ছি না!'",
+          "en": "An undulating wall of hills ringed deserted Alinagar, while the river traced silvery alpona patterns across the fields. After searching all day with nothing to show, Sundarbabu rebelled by the riverbank. “Honestly, I’m not taking another step!”"
+        },
+        {
+          "bn": "জয়ন্ত বললে, 'আজকের রাতটা আমরা এইখানেই কাটিয়ে দেবো।' সুন্দরবাবু চমকে উঠলেন—'মাফ কর ভাই, আমি বিধবা স্ত্রীলোক নই, উপোস-টুপোস আমার ধাতে সহ্য হয় না!'",
+          "en": "Jayanta announced, “We’re spending tonight right here.” Sundarbabu gasped, “Spare me, my friend—I’m not going hungry! Fasting doesn’t agree with me at all!” (In 1939 Bengal he joked about widow fasting customs.)"
+        },
+        {
+          "bn": "জয়ন্ত মৃদু হেসে বললে, 'নিশীথবাবু, বলুন তো আপনাদের গাড়িতে রসদ কী আছে?' নিশীথ বললে, 'এক কাঁদি মর্তমান কলা, ল্যাংড়া আম, সন্দেশ, ছয় ডজন চিকেন স্যান্ডউইচ, কিছু কেক, আর বিস্কুট!' সুন্দরবাবু একটু নরম হলেন।",
+          "en": "Jayanta smiled faintly. “Nishithbabu, tell him what supplies you’ve packed in the car.” “A bunch of Martaman bananas, Langra mangoes, sandesh, six dozen chicken sandwiches, cake, and biscuits!” Suddenly Sundarbabu didn’t mind staying quite as much."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "undulating",
+          "bn": "ঢেউ-খেলানো",
+          "pron": "আন-ডিউ-লেটিং",
+          "pos": "adj"
+        },
+        {
+          "word": "rebelled",
+          "bn": "বিদ্রোহ করল",
+          "pron": "রি-বেল্ড",
+          "pos": "verb"
+        },
+        {
+          "word": "supplies",
+          "bn": "রসদ / খাদ্যসামগ্রী",
+          "pron": "সাপ্লাইজ",
+          "pos": "noun"
+        },
+        {
+          "word": "fasting",
+          "bn": "উপোস করা",
+          "pron": "ফাস্টিং",
+          "pos": "noun"
+        }
+      ],
+      "tips": [
+        {
+          "type": "Cultural Gloss",
+          "text": "Authentic Bengal treats: Martaman bananas (মর্তমান কলা), Langra mangoes (ল্যাংড়া আম), sandesh (সন্দেশ), and alpona (আলপনা) rice-paste floor art!"
+        },
+        {
+          "type": "Spoken English",
+          "text": "Instead of stiff 'I do not care for the proposal', say 'I don't like the idea of staying here!'"
+        }
+      ],
+      "quiz": [
+        {
+          "type": "meaning",
+          "prompt": "What does 'undulating hills' mean?",
+          "options": [
+            "Wave-like, rolling hills",
+            "Flat desert",
+            "Sharp icy peaks",
+            "Dry stones"
+          ],
+          "answer": "Wave-like, rolling hills",
+          "explain": "Undulating = ঢেউ-খেলানো।"
+        },
+        {
+          "type": "fill",
+          "prompt": "Honestly, I'm not ___ another single step!",
+          "options": [
+            "taking",
+            "making",
+            "doing",
+            "going"
+          ],
+          "answer": "taking",
+          "explain": "We 'take a step' in English (never 'do a step')."
+        },
+        {
+          "type": "arrange",
+          "prompt": "Arrange: 'আমি উপোস করতে পারব না!'",
+          "words": [
+            "me!",
+            "with",
+            "agree",
+            "doesn't",
+            "Fasting"
+          ],
+          "answer": [
+            "Fasting",
+            "doesn't",
+            "agree",
+            "with",
+            "me!"
+          ],
+          "explain": "Natural idiom: 'something doesn't agree with me'."
+        },
+        {
+          "type": "banglish",
+          "prompt": "Pick the accurate English wording:",
+          "options": [
+            "Sundarbabu stepped into Nishith's personal car.",
+            "Sundarbabu stepped into Amiya and his friends' car."
+          ],
+          "answer": "Sundarbabu stepped into Amiya and his friends' car.",
+          "explain": "'নিশীথদের মোটর' means Nishith and his friends' group car — Amiya owns/drives it!"
+        },
+        {
+          "type": "match",
+          "prompt": "Match Bengali words to English",
+          "pairs": [
+            [
+              "undulating",
+              "ঢেউ-খেলানো"
+            ],
+            [
+              "supplies",
+              "রসদ"
+            ],
+            [
+              "fasting",
+              "উপোস"
+            ],
+            [
+              "rebelled",
+              "বিদ্রোহ করল"
+            ]
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Say it with Sundarbabu's grumble:",
+          "text": "Honestly, I'm not taking another step!"
+        }
+      ]
+    },
+    {
+      "id": "mp_c3_e2",
+      "chapter": 3,
+      "num": 6,
+      "title": "Six Pairs of Footprints",
+      "titleBn": "ছয় জোড়া পদচিহ্ন",
+      "xp": 35,
+      "paragraphs": [
+        {
+          "bn": "মানিক হঠাৎ নদীর তীরে দেখিয়ে বললে, 'বালির উপরে এই পায়ের দাগগুলো কিসের?' জয়ন্ত গজকাঠি বার করে মাপতে লাগল—'একজন খুব ঢ্যাঙা, একজন খুব মোটা, আর একজনের ডান-পা খোঁড়া! এখানে ছয়জোড়া আলাদা পায়ের দাগ আছে।' অমিয় ফ্যাকাশে মুখে বললে, 'তাদের দলেও ছয়জন ছিল!'",
+          "en": "Manik pointed at the riverbank. “Then what are these footprints in the sand?” Jayanta pulled out a yardstick and measured carefully. “One man’s extraordinarily tall, another’s very heavy, and one limps on his right foot. Six distinct pairs!” Amiya went pale. “Six men attacked us too!”"
+        },
+        {
+          "bn": "দাগগুলো ঢুকেছে নদীর ধারে এক ভাঙা প্রাচীর-ঘেরা জঙ্গলময় জমির ভিতরে। সুন্দরবাবু স্যান্ডউইচ আর এক ছড়া কলা হাতে হাঁসফাঁস করতে করতে এসে বললেন, 'বাব্বাঃ, ওটা যে গোরস্থান বলে মনে হচ্ছে!'",
+          "en": "The tracks led straight into a walled, overgrown plot beside the river. Sundarbabu ran up panting, sandwiches in one hand and bananas in the other. “Good heavens—that looks like a graveyard!”"
+        },
+        {
+          "bn": "জয়ন্ত দৃঢ়স্বরে বললে, 'এক রাত্রের হেরফেরে সুযোগ নষ্ট হতে পারে। আমি আজকেই গোরস্থানটা দেখব।' আচম্বিতে খানিক তফাতে হাঃ হাঃ হাঃ হাঃ করে কঠিন, নিষ্ঠুর অট্টহাসি উঠল! সুন্দরবাবুর হাত থেকে কলার ছড়া খসে পড়ল।",
+          "en": "Jayanta spoke firmly: “Waiting even one night could blow our whole chance. I’m checking that graveyard tonight.” Suddenly, a cruel roar of laughter echoed nearby—ha, ha, ha, ha! The bananas slipped right out of Sundarbabu’s hand."
+        }
+      ],
+      "vocab": [
+        {
+          "word": "limps",
+          "bn": "খোঁড়ায়",
+          "pron": "লিম্পস",
+          "pos": "verb"
+        },
+        {
+          "word": "distinct",
+          "bn": "স্পষ্ট / আলাদা",
+          "pron": "ডিস্টিংক্ট",
+          "pos": "adj"
+        },
+        {
+          "word": "overgrown",
+          "bn": "জঙ্গলময় / ঝোপঝাড়ে ভরা",
+          "pron": "ওভার-গ্রোন",
+          "pos": "adj"
+        },
+        {
+          "word": "blow our chance",
+          "bn": "সুযোগ নষ্ট করে দেওয়া",
+          "pron": "ব্লো আওয়ার চান্স",
+          "pos": "idiom"
+        }
+      ],
+      "tips": [
+        {
+          "type": "Spoken English",
+          "text": "Compare 'Waiting even one night could blow our chance' with stiff textbook 'A delay of even a single night could ruin the opportunity'."
+        },
+        {
+          "type": "Historical Note",
+          "text": "In 1939 Bengali, Jayanta compares trackers to 'Red Indians' — today in English we respectfully say 'Native American trackers'."
+        }
+      ],
+      "quiz": [
+        {
+          "type": "meaning",
+          "prompt": "What does 'blow our whole chance' mean?",
+          "options": [
+            "Ruin our opportunity",
+            "Call the police",
+            "Blow out the lanterns",
+            "Win easily"
+          ],
+          "answer": "Ruin our opportunity",
+          "explain": "Informal spoken idiom for 'সুযোগ নষ্ট করা।'"
+        },
+        {
+          "type": "fill",
+          "prompt": "One member of the group ___ on his right foot.",
+          "options": [
+            "limps",
+            "jumps",
+            "runs",
+            "sings"
+          ],
+          "answer": "limps",
+          "explain": "Limp = খোঁড়ানো।"
+        },
+        {
+          "type": "arrange",
+          "prompt": "Arrange: 'আমি আজকেই গোরস্থানটা দেখব।'",
+          "words": [
+            "tonight.",
+            "graveyard",
+            "that",
+            "checking",
+            "I'm"
+          ],
+          "answer": [
+            "I'm",
+            "checking",
+            "that",
+            "graveyard",
+            "tonight."
+          ],
+          "explain": "Present continuous for firm near-future plans!"
+        },
+        {
+          "type": "banglish",
+          "prompt": "Pick natural English for 'এমন ঠাট্টা আমি পছন্দ করি না':",
+          "options": [
+            "I am not enjoying jokes right now.",
+            "I'm not in the mood for jokes!"
+          ],
+          "answer": "I'm not in the mood for jokes!",
+          "explain": "'Not in the mood for...' is peak spoken English."
+        },
+        {
+          "type": "match",
+          "prompt": "Match vocab pairs",
+          "pairs": [
+            [
+              "limps",
+              "খোঁড়ায়"
+            ],
+            [
+              "distinct",
+              "আলাদা / স্পষ্ট"
+            ],
+            [
+              "overgrown",
+              "জঙ্গলময়"
+            ],
+            [
+              "blow our chance",
+              "সুযোগ নষ্ট করা"
+            ]
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Read aloud with tension:",
+          "text": "Waiting even one night could blow our whole chance. I'm checking that graveyard tonight."
+        }
+      ]
+    }
+  ]
+}
