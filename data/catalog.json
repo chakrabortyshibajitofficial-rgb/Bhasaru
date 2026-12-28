@@ -1,0 +1,128 @@
+{
+  "appName": "Bhasaru",
+  "appNameBn": "ভাষারু",
+  "contentVersion": "1.0.0",
+  "updatedAt": "2026-12-28",
+  "updatePolicy": "network-first-with-offline-fallback",
+  "firebase": {
+    "enabled": false,
+    "comment": "Optional: paste your Firebase project config in js/firebase-sync.js for zero-zip real-time Firestore updates & multi-device Google Sign-In."
+  },
+  "founderNotesFile": "data/founder_notes.json",
+  "stories": [
+    {
+      "id": "manush_pishach",
+      "title": "The Human Ghoul",
+      "titleBn": "মানুষ পিশাচ",
+      "author": "Shri Hemendra Kumar Roy",
+      "authorBn": "শ্রী হেমেন্দ্র কুমার রায় (১৮৮৮–১৯৬৩)",
+      "published": 1939,
+      "editionNote": "Public-domain Bengali original (India); newly edited spoken English translation for Bhasaru.",
+      "chapters": [
+        {
+          "chapter": 1,
+          "title": "Deserted Alinagar",
+          "titleBn": "জনশূন্য আলিনগর",
+          "file": "data/story/ch01.json",
+          "unlocked": true,
+          "episodesCount": 2
+        },
+        {
+          "chapter": 2,
+          "title": "Living Eyes of the Dead",
+          "titleBn": "মরা মানুষের জ্যান্ত চোখ",
+          "file": "data/story/ch02.json",
+          "unlocked": true,
+          "episodesCount": 2
+        },
+        {
+          "chapter": 3,
+          "title": "Footprints and the Graveyard",
+          "titleBn": "পদচিহ্ন ও গোরস্থান",
+          "file": "data/story/ch03.json",
+          "unlocked": true,
+          "episodesCount": 2
+        },
+        {
+          "chapter": 4,
+          "title": "That Dreadful 'Six' Once Again",
+          "titleBn": "আবার সেই মারাত্মক 'ছয়'",
+          "file": "data/story/ch04.json",
+          "unlocked": true,
+          "episodesCount": 2
+        },
+        {
+          "chapter": 5,
+          "title": "Nawab",
+          "titleBn": "নবাব",
+          "file": "data/story/ch05.json",
+          "unlocked": true,
+          "episodesCount": 2
+        },
+        {
+          "chapter": 6,
+          "title": "Coming Soon — Ch. 6+",
+          "titleBn": "শীঘ্রই আসছে — ষষ্ঠ পরিচ্ছেদ+",
+          "file": null,
+          "unlocked": false,
+          "episodesCount": 0
+        }
+      ]
+    }
+  ],
+  "compEnglish": {
+    "scope": "English Subject Only",
+    "chapters": [
+      {
+        "id": "ch01_ows",
+        "chapter": 1,
+        "title": "One-Word Substitution",
+        "titleBn": "এক কথায় প্রকাশ",
+        "file": "data/comp_english/ch01_ows.json",
+        "unlocked": true,
+        "totalTerms": 243,
+        "mcqCount": 50
+      },
+      {
+        "id": "ch02_idioms",
+        "chapter": 2,
+        "title": "Idioms & Phrases",
+        "titleBn": "বাগধারা ও বাক্যাংশ",
+        "file": "data/comp_english/ch02_idioms.json",
+        "unlocked": true,
+        "totalTerms": 207,
+        "mcqCount": 50
+      },
+      {
+        "id": "ch03_syn",
+        "chapter": 3,
+        "title": "Synonyms & Antonyms",
+        "titleBn": "সমার্থক ও বিপরীত শব্দ",
+        "file": null,
+        "unlocked": false,
+        "totalTerms": 0,
+        "mcqCount": 0
+      },
+      {
+        "id": "ch04_phrasal",
+        "chapter": 4,
+        "title": "Phrasal Verbs & Prepositions",
+        "titleBn": "ফ্রেজাল ভার্ব ও প্রিপজিশন",
+        "file": null,
+        "unlocked": false,
+        "totalTerms": 0,
+        "mcqCount": 0
+      },
+      {
+        "id": "ch05_error",
+        "chapter": 5,
+        "title": "Error Spotting & Tense",
+        "titleBn": "ভুল নির্ণয় ও কাল",
+        "file": null,
+        "unlocked": false,
+        "totalTerms": 0,
+        "mcqCount": 0
+      }
+    ]
+  }
+}
