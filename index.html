@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <meta name="theme-color" content="#C44D2B" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Bhasaru" />
+  <title>Bhasaru · ভাষারু — Spoken & Competitive English</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=1.0.0" />
+</head>
+<body>
+  <div id="app-shell">
+    <!-- Loading splash -->
+    <div id="loading-screen" class="fullscreen-overlay">
+      <div class="splash-card">
+        <img src="assets/icon-192.png" alt="Bhasaru icon" class="splash-icon" />
+        <h1 class="brand-title">Bhasaru <span class="bn">ভাষারু</span></h1>
+        <p class="splash-sub">Spoken & Competitive English</p>
+        <div class="loader-bar"><div class="loader-fill"></div></div>
+        <p id="loading-status" class="muted tiny">Syncing latest lessons…</p>
+      </div>
+    </div>
+
+    <!-- Signup Screen (first visit only) -->
+    <div id="signup-screen" class="fullscreen-overlay hidden">
+      <div class="auth-card">
+        <div class="auth-brand">
+          <img src="assets/icon-192.png" alt="Bhasaru icon" class="auth-icon" />
+          <div>
+            <h1 class="brand-title">Bhasaru <span class="bn">ভাষারু</span></h1>
+            <p class="tiny muted">West Bengal's Spoken & Competitive English App</p>
+          </div>
+        </div>
+        <h2>Create your free profile</h2>
+        <p class="muted small">Track streaks, daily study time, stories, and English-only competitive quizzes on this phone.</p>
+        <form id="signup-form">
+          <label for="input-name">Your Name / তোমার নাম</label>
+          <input id="input-name" type="text" placeholder="e.g., Arjun Das" required maxlength="40" autocomplete="name" />
+          <label for="input-level">Your Current Level</label>
+          <select id="input-level">
+            <option value="School (Class 8–10)">School (Class 8–10)</option>
+            <option value="HS / College (Class 11–UG)" selected>HS / College (Class 11–UG)</option>
+            <option value="WBCS / Panchayat / Job Aspirant">WBCS / Panchayat / Job Aspirant</option>
+          </select>
+          <label for="input-goal">Daily Study Goal</label>
+          <select id="input-goal">
+            <option value="10">10 minutes / day</option>
+            <option value="15" selected>15 minutes / day</option>
+            <option value="20">20 minutes / day</option>
+            <option value="30">30 minutes / day</option>
+          </select>
+          <button type="submit" class="btn btn-primary btn-block">Start Learning · শুরু করো →</button>
+        </form>
+        <p class="tiny muted center" style="margin-top:10px;">Saves offline on your device. Updates automatically whenever new stories or topics go live.</p>
+      </div>
+    </div>
+
+    <!-- Mandatory Notes from the Founder Carousel -->
+    <div id="founder-carousel" class="fullscreen-overlay hidden">
+      <div class="carousel-card">
+        <div class="carousel-top">
+          <span class="pill-amber">Notes from the Founder · প্রতিষ্ঠাতার বার্তা</span>
+          <span id="carousel-counter" class="tiny muted">1 / 3</span>
+        </div>
+        <div class="carousel-dots" id="carousel-dots"></div>
+        <div class="quote-box">
+          <div class="quote-mark">“</div>
+          <p id="carousel-en" class="quote-en"></p>
+          <p id="carousel-bn" class="quote-bn bn"></p>
+          <div class="quote-attr">
+            <span id="carousel-author-en"></span>
+            <span id="carousel-author-bn" class="bn"></span>
+          </div>
+        </div>
+        <button id="carousel-next-btn" class="btn btn-primary btn-block">I Read This — Continue →</button>
+      </div>
+    </div>
+
+    <!-- Sticky Top Header -->
+    <header class="app-header">
+      <div class="header-left">
+        <img src="assets/icon-192.png" alt="B" class="header-logo" />
+        <div>
+          <div class="header-brand">Bhasaru <span class="bn">ভাষারু</span></div>
+          <div class="header-sub">Ver <span id="header-ver">1.0.0</span></div>
+        </div>
+      </div>
+      <div class="header-stats">
+        <button id="pill-time" class="stat-pill stat-time" title="Today's study time">⏱ <span id="stat-time">0m</span></button>
+        <div class="stat-pill stat-streak" title="Streak">🔥 <span id="stat-streak">1</span></div>
+        <div class="stat-pill stat-xp" title="XP">⭐ <span id="stat-xp">0</span></div>
+        <div class="stat-pill stat-hearts" title="Hearts">❤️ <span id="stat-hearts">5</span></div>
+      </div>
+    </header>
+
+    <!-- Random Founder Note Banner (on load / refresh) -->
+    <div id="random-quote-banner" class="quote-banner hidden">
+      <div class="quote-banner-content">
+        <p id="banner-en" class="banner-en"></p>
+        <p id="banner-bn" class="banner-bn bn"></p>
+        <p class="banner-attr"><span id="banner-author-en"></span> · <span id="banner-author-bn" class="bn"></span></p>
+      </div>
+      <div class="quote-banner-actions">
+        <button id="banner-shuffle" class="icon-btn" title="Another quote">↻</button>
+        <button id="banner-close" class="icon-btn" title="Hide">×</button>
+      </div>
+    </div>
+
+    <!-- Sync toast -->
+    <div id="toast" class="toast hidden"></div>
+
+    <!-- Main Scroll Area -->
+    <main id="main-content" class="main-content"></main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav">
+      <button class="nav-btn active" data-tab="story">
+        <span class="nav-ico">📖</span>
+        <span>Story</span>
+      </button>
+      <button class="nav-btn" data-tab="comp">
+        <span class="nav-ico">🎯</span>
+        <span>Comp. Eng</span>
+      </button>
+      <button class="nav-btn" data-tab="words">
+        <span class="nav-ico">📚</span>
+        <span>Words</span>
+      </button>
+      <button class="nav-btn" data-tab="time">
+        <span class="nav-ico">⏱</span>
+        <span>Time</span>
+      </button>
+      <button class="nav-btn" data-tab="founder">
+        <span class="nav-ico">👤</span>
+        <span>Founder</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Optional: Firebase hook placeholder (disabled by default; see README_DEPLOY.txt) -->
+  <script src="app.js?v=1.0.0"></script>
+</body>
+</html>
